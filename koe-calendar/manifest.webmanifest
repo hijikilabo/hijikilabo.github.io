@@ -1,0 +1,14 @@
+{
+  "name": "こえ。｜声で入れる手帳",
+  "short_name": "こえ。",
+  "description": "声で入れる手帳。書くより、話そう。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#d9534f",
+  "lang": "ja",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
