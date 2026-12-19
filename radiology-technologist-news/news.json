@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-18",
+    "category": "放射線治療",
+    "importance": "低",
+    "headline": "日立、放射線治療後の経過予測AI開発 頭頸部がんの腫瘍縮小予測で正解率85.8％ - 医療テックニュース",
+    "summary": "日立製作所は12月18日、日立ハイテク（東京・港区）、藤田医科大学（愛知・豊明市）と、放射線治療後のがん患者の経過を予測するAI（人工知能）技術を開発したと発表した。",
+    "why": "",
+    "source": "医療テックニュース",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByY05TcjczdFZKX01mOVI2a09aQjROQXFROVRGUEZQY1RyT251Z0JxdV9FeXR6VU8tYW1uYjJGN2FzWmtvczl2U1dOc210NVQydmR0WnJaSkhtTU80R09iSA?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-19"
+  },
+  {
     "date": "2026-12-17",
     "category": "MRI",
     "importance": "中",
@@ -2389,18 +2401,6 @@
     "why": "",
     "source": "日本放射線技術学会 中国・四国支部",
     "url": "https://jsrt-chushi.jp/?p=6314",
-    "track": "general",
-    "summary_tried": "2026-11-26"
-  },
-  {
-    "date": "2026-11-26",
-    "category": "マンモグラフィ",
-    "importance": "低",
-    "headline": "「胸の圧迫や痛みは全くない」無痛MRI乳がん検診とは？ マンモグラフィーとの併用やメリット・デメリットを解説 - TBS NEWS DIG",
-    "summary": "",
-    "why": "",
-    "source": "TBS NEWS DIG",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVVNVS2lqSXdFRjQ5WVRoSEZKWEF6Rl8yX1hCYTZiM1dYM2dYVDI0R3dkaTNXREZhdXc1bTA0aDUzdWJOX1JkWUJQMkhVSV9EOGtqRGJzVE5MRkpCZXZjcUgyeU9OS0tNWGFzaXNEM2pKZU93VTFXVW91WEZpa2dGNGxyNEdSbGxoNlhxMUlIU2tnZ0t3czBmM1pKV3E3REppQXlPbFlsbG5vdHFfbTJCZkdvQ2Q4MmZfeEZjZUVOdkl5QkRVZG1EM0R4Z0pUVUZ4R1RkTXo5eWd4NlJYOVlPTGpJSDZnUzB2aXp0ZG9OLWtfSmZ1NUE?oc=5",
     "track": "general",
     "summary_tried": "2026-11-26"
   }

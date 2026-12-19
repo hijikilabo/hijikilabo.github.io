@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-19T11:24+09:00",
-  "added": 3,
+  "checked_at": "2026-12-19T14:39+09:00",
+  "added": 4,
   "total": 200,
   "sources": {
     "医療機能評価機構": {
@@ -42,7 +42,7 @@
       "last_ok": "2026-12-19"
     },
     "香川県診療放射線技師会": {
-      "listed": 10,
+      "listed": 9,
       "picked": 5,
       "last_ok": "2026-12-19"
     },
@@ -59,7 +59,7 @@
     "愛媛県診療放射線技師会": {
       "listed": 0,
       "picked": 0,
-      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1797646977\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1797646977\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
+      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1797658420\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1797658420\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
       "last_ok": "2026-11-28",
       "failing_since": "2026-11-28",
       "failing_days": 22,
@@ -172,10 +172,12 @@
       "last_ok": "2026-12-19"
     },
     "日本放射線技術学会雑誌": {
-      "error": "RSS: [Errno 104] Connection reset by peer; 目次: [Errno 104] Connection reset by peer",
-      "last_ok": "2026-12-19",
-      "failing_since": "2026-12-19",
-      "failing_days": 1
+      "feed_entries": 4,
+      "rss_items": 4,
+      "listed": 4,
+      "warning": "目次: The read operation timed out",
+      "added": 0,
+      "last_ok": "2026-12-19"
     },
     "日本消化器がん検診学会雑誌": {
       "error": "RSS: [Errno 104] Connection reset by peer; 目次: [Errno 104] Connection reset by peer",
@@ -184,40 +186,48 @@
       "failing_days": 1
     },
     "日本乳癌検診学会誌": {
-      "error": "RSS: [Errno 104] Connection reset by peer; 目次: HTTP Error 503: Service Unavailable",
+      "error": "RSS: [Errno 104] Connection reset by peer; 目次: [Errno 104] Connection reset by peer",
       "last_ok": "2026-12-19",
       "failing_since": "2026-12-19",
       "failing_days": 1
     },
     "日本磁気共鳴医学会雑誌": {
-      "error": "RSS: HTTP Error 503: Service Unavailable; 目次: HTTP Error 503: Service Unavailable",
-      "last_ok": "2026-12-19",
-      "failing_since": "2026-12-19",
-      "failing_days": 1
+      "feed_entries": 1,
+      "rss_items": 1,
+      "listed": 1,
+      "warning": "目次: [Errno 104] Connection reset by peer",
+      "added": 0,
+      "last_ok": "2026-12-19"
     },
     "医学物理": {
-      "error": "RSS: HTTP Error 503: Service Unavailable; 目次: HTTP Error 503: Service Unavailable",
+      "error": "RSS: [Errno 104] Connection reset by peer; 目次: The read operation timed out",
       "last_ok": "2026-12-19",
       "failing_since": "2026-12-19",
       "failing_days": 1
     },
     "核医学": {
-      "error": "RSS: HTTP Error 503: Service Unavailable; 目次: HTTP Error 503: Service Unavailable",
-      "last_ok": "2026-12-19",
-      "failing_since": "2026-12-19",
-      "failing_days": 1
+      "feed_entries": 0,
+      "rss_items": 0,
+      "listed": 0,
+      "warning": "目次: [Errno 104] Connection reset by peer",
+      "empty_ok": true,
+      "added": 0,
+      "last_ok": "2026-12-19"
     },
     "医用画像情報学会雑誌": {
-      "error": "RSS: HTTP Error 503: Service Unavailable; 目次: HTTP Error 503: Service Unavailable",
+      "error": "RSS: [Errno 104] Connection reset by peer; 目次: [Errno 104] Connection reset by peer",
       "last_ok": "2026-12-19",
       "failing_since": "2026-12-19",
       "failing_days": 1
     },
     "Medical Imaging Technology": {
-      "error": "RSS: [Errno 104] Connection reset by peer; 目次: [Errno 104] Connection reset by peer",
-      "last_ok": "2026-12-19",
-      "failing_since": "2026-12-19",
-      "failing_days": 1
+      "feed_entries": 0,
+      "rss_items": 0,
+      "listed": 0,
+      "warning": "目次: [Errno 104] Connection reset by peer",
+      "empty_ok": true,
+      "added": 0,
+      "last_ok": "2026-12-19"
     },
     "日本インターベンショナルラジオロジー学会雑誌": {
       "error": "RSS: [Errno 104] Connection reset by peer; 目次: [Errno 104] Connection reset by peer",
@@ -232,8 +242,8 @@
       "failing_days": 1
     },
     "要約": {
-      "tried": 0,
-      "filled": 0,
+      "tried": 1,
+      "filled": 1,
       "remaining": 0
     },
     "香川県技師会の予定表": {
