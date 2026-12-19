@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-19T14:39+09:00",
-  "added": 4,
+  "checked_at": "2026-12-19T19:11+09:00",
+  "added": 5,
   "total": 200,
   "sources": {
     "医療機能評価機構": {
@@ -59,7 +59,7 @@
     "愛媛県診療放射線技師会": {
       "listed": 0,
       "picked": 0,
-      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1797658420\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1797658420\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
+      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1797674998\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1797674998\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
       "last_ok": "2026-11-28",
       "failing_since": "2026-11-28",
       "failing_days": 22,
@@ -174,76 +174,86 @@
     "日本放射線技術学会雑誌": {
       "feed_entries": 4,
       "rss_items": 4,
+      "contents_items": 2,
       "listed": 4,
-      "warning": "目次: The read operation timed out",
       "added": 0,
       "last_ok": "2026-12-19"
     },
     "日本消化器がん検診学会雑誌": {
-      "error": "RSS: [Errno 104] Connection reset by peer; 目次: [Errno 104] Connection reset by peer",
-      "last_ok": "2026-12-19",
-      "failing_since": "2026-12-19",
-      "failing_days": 1
+      "feed_entries": 0,
+      "rss_items": 0,
+      "contents_items": 17,
+      "listed": 17,
+      "added": 0,
+      "last_ok": "2026-12-19"
     },
     "日本乳癌検診学会誌": {
-      "error": "RSS: [Errno 104] Connection reset by peer; 目次: [Errno 104] Connection reset by peer",
-      "last_ok": "2026-12-19",
-      "failing_since": "2026-12-19",
-      "failing_days": 1
+      "feed_entries": 0,
+      "rss_items": 0,
+      "contents_items": 29,
+      "listed": 29,
+      "added": 0,
+      "last_ok": "2026-12-19"
     },
     "日本磁気共鳴医学会雑誌": {
       "feed_entries": 1,
       "rss_items": 1,
-      "listed": 1,
-      "warning": "目次: [Errno 104] Connection reset by peer",
+      "contents_items": 13,
+      "listed": 14,
       "added": 0,
       "last_ok": "2026-12-19"
     },
     "医学物理": {
-      "error": "RSS: [Errno 104] Connection reset by peer; 目次: The read operation timed out",
-      "last_ok": "2026-12-19",
-      "failing_since": "2026-12-19",
-      "failing_days": 1
+      "feed_entries": 12,
+      "rss_items": 11,
+      "contents_items": 11,
+      "listed": 11,
+      "added": 0,
+      "last_ok": "2026-12-19"
     },
     "核医学": {
       "feed_entries": 0,
       "rss_items": 0,
-      "listed": 0,
-      "warning": "目次: [Errno 104] Connection reset by peer",
-      "empty_ok": true,
+      "contents_items": 10,
+      "listed": 10,
       "added": 0,
       "last_ok": "2026-12-19"
     },
     "医用画像情報学会雑誌": {
-      "error": "RSS: [Errno 104] Connection reset by peer; 目次: [Errno 104] Connection reset by peer",
-      "last_ok": "2026-12-19",
-      "failing_since": "2026-12-19",
-      "failing_days": 1
+      "feed_entries": 0,
+      "rss_items": 0,
+      "contents_items": 5,
+      "listed": 5,
+      "added": 0,
+      "last_ok": "2026-12-19"
     },
     "Medical Imaging Technology": {
       "feed_entries": 0,
       "rss_items": 0,
-      "listed": 0,
-      "warning": "目次: [Errno 104] Connection reset by peer",
-      "empty_ok": true,
+      "contents_items": 11,
+      "listed": 11,
       "added": 0,
       "last_ok": "2026-12-19"
     },
     "日本インターベンショナルラジオロジー学会雑誌": {
-      "error": "RSS: [Errno 104] Connection reset by peer; 目次: [Errno 104] Connection reset by peer",
-      "last_ok": "2026-12-19",
-      "failing_since": "2026-12-19",
-      "failing_days": 1
+      "feed_entries": 0,
+      "rss_items": 0,
+      "contents_items": 7,
+      "listed": 7,
+      "added": 0,
+      "last_ok": "2026-12-19"
     },
     "超音波検査技術": {
-      "error": "RSS: [Errno 104] Connection reset by peer; 目次: [Errno 104] Connection reset by peer",
-      "last_ok": "2026-12-19",
-      "failing_since": "2026-12-19",
-      "failing_days": 1
+      "feed_entries": 1,
+      "rss_items": 1,
+      "contents_items": 10,
+      "listed": 11,
+      "added": 0,
+      "last_ok": "2026-12-19"
     },
     "要約": {
-      "tried": 1,
-      "filled": 1,
+      "tried": 2,
+      "filled": 2,
       "remaining": 0
     },
     "香川県技師会の予定表": {
