@@ -1,6 +1,69 @@
 {
- "checked_at": "2026-12-19T19:10+09:00",
+ "checked_at": "2026-12-20T13:58+09:00",
  "items": [
+  {
+   "journal": "日本放射線技術学会雑誌",
+   "title": "入門編 11. データ・AI利活用における留意事項① 医療データの適正利用とAIの信頼性",
+   "url": "https://doi.org/10.6009/jjrt.26-1207",
+   "published": "2026-12-20",
+   "authors": "長谷川 慎",
+   "added": "2026-12-20",
+   "category": "AI"
+  },
+  {
+   "journal": "日本放射線技術学会雑誌",
+   "title": "標準・規格委員会だより",
+   "url": "https://doi.org/10.6009/jjrt.26-1206",
+   "published": "2026-12-20",
+   "authors": "澤田 弘,三宅 博之,勝野 泰裕,齋藤 祐樹,前田 賢,関本 道治,井関 康,木藤 里恵",
+   "added": "2026-12-20",
+   "category": "その他"
+  },
+  {
+   "journal": "日本放射線技術学会雑誌",
+   "title": "9. モデルベースドスタディ",
+   "url": "https://doi.org/10.6009/jjrt.26-1205",
+   "published": "2026-12-20",
+   "authors": "成田 優輝",
+   "added": "2026-12-20",
+   "category": "その他"
+  },
+  {
+   "journal": "日本放射線技術学会雑誌",
+   "title": "9. X線動態撮影の意義と撮影技術",
+   "url": "https://doi.org/10.6009/jjrt.26-1204",
+   "published": "2026-12-20",
+   "authors": "福岡 秀彦",
+   "added": "2026-12-20",
+   "category": "その他"
+  },
+  {
+   "journal": "日本放射線技術学会雑誌",
+   "title": "医療機器の国際展開を支えるJIRA国際委員会の取り組み—米国関税措置への対応と中東情勢の影響評価—",
+   "url": "https://doi.org/10.6009/jjrt.26-1203",
+   "published": "2026-12-20",
+   "authors": "福永 智久",
+   "added": "2026-12-20",
+   "category": "その他"
+  },
+  {
+   "journal": "日本放射線技術学会雑誌",
+   "title": "2. CT分野における主要な国際学会と学術誌ならびに国際的な研究動向の概要",
+   "url": "https://doi.org/10.6009/jjrt.26-1202",
+   "published": "2026-12-20",
+   "authors": "船間 芳憲",
+   "added": "2026-12-20",
+   "category": "CT"
+  },
+  {
+   "journal": "日本放射線技術学会雑誌",
+   "title": "AIの進歩は，放射線技術学の進歩か",
+   "url": "https://doi.org/10.6009/jjrt.26-1201",
+   "published": "2026-12-20",
+   "authors": "寺本 篤司",
+   "added": "2026-12-20",
+   "category": "AI"
+  },
   {
    "journal": "日本磁気共鳴医学会雑誌",
    "title": "MRIにおけるインシデントの定量評価法の検討",
