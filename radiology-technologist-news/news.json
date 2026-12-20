@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-20",
+    "category": "制度",
+    "importance": "中",
+    "headline": "第78回診療放射線技師国家試験受験地別合格者情報 - 厚生労働省",
+    "summary": "",
+    "why": "",
+    "source": "厚生労働省",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3VIWWkxUFBnTFhfTERub2oxZHczQXhuUHhYanRobXYtbWJseU1nM19McGFTQjB0VzV4eF9TX200LU5Ha0hQVFl3RHAtMzU0R29BbWRiQ1F0bjZVWm1rc0g2RWplaGlQWEYtYUh4eXIyZmhBcVFJc1ZGT0h0OHJWVEFCVQ?oc=5",
+    "track": "official",
+    "summary_tried": "2026-12-21"
+  },
+  {
+    "date": "2026-12-20",
     "category": "放射線治療",
     "importance": "低",
     "headline": "放射線治療装置「オクスレイ」東北初導入 竹田綜合病院、患者の負担軽減:地域ニュース - 福島民友新聞社",
@@ -2389,18 +2401,6 @@
     "why": "",
     "source": "ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPRXN0VW5wY3JVZHBmeXNBMThuaWxxaGE2QTVSYWc5RFI4eUJtOXdOZDZ4Ry0wWUVnSUQxUnBWSUhtYmVta2JUN081S2NFN3d1T2ZQTnQtbjB0U0Etc2I4?oc=5",
-    "track": "general",
-    "summary_tried": "2026-11-29"
-  },
-  {
-    "date": "2026-11-29",
-    "category": "その他",
-    "importance": "低",
-    "headline": "胃カメラの挿入も麻酔も不要 革新的な画像診断機器がハイテクフェアに登場 - Infoseek",
-    "summary": "第28回中国国際ハイテク成果交易会（ハイテクフェア）が深セン市で開催されています。今年のハイテクフェアでは、さまざ…",
-    "why": "",
-    "source": "Infoseek",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01WklIamVJUnVWVmdKeEVvMWRQZFJIeEM2ZFdaRUVFV3dUaF91RkU0dVpPWncyMTRjOEVlS3g0Zi1SQ3BVQ1dnVU5iZWQxdnV0MGt2dXl3NkhoczFPdGRKc3UwN0N5WmRhdVE?oc=5",
     "track": "general",
     "summary_tried": "2026-11-29"
   }
