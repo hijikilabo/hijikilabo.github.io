@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-11-30",
+    "category": "核医学",
+    "importance": "中",
+    "headline": "第43回放射性医薬品取り扱いガイドライン講習会オンライン開催について",
+    "summary": "第43回放射性医薬品取り扱いガイドライン講習会が令和9年2月1日～2月28日にかけてオンライン開催にて開催されることとなりました。詳細については下記のURL先をご覧いただき、必要な方はお申し込みください。",
+    "why": "",
+    "source": "日本核医学会",
+    "url": "https://jsnm.org/archives/10471/",
+    "track": "official",
+    "summary_tried": "2026-12-22"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "AI",
+    "importance": "低",
+    "headline": "Quantivly、放射線科向けAIプラットフォームの拡大に向けシリーズAで750万ドルを調達 - Unite.AI",
+    "summary": "Quantivlyは、放射線科が既存のスキャナーとスタッフでより多くの患者に対応できるよう支援するAIプラットフォームの拡大に向け、シリーズAで750万ドルを調達した。",
+    "why": "",
+    "source": "Unite.AI",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc25XdHU0SzhwNG90MW1FN1NVUjFCdFZMTVEzd1BNcEVqZEY0T3VjY2dVOEJjU3hFRE9ZaElla09DRDdfUnF5blY4cG1WVFFKSm84c1pnZFlFaHFzOVhBRXNGeFlEeWh4ek1DZXVUb09RdmJjRzF3WkhNU09vTlBQcUxaUUwzR2VESl9fYjJoQ1Mya2pN?oc=5",
+    "track": "official",
+    "summary_tried": "2026-12-22"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "教育",
+    "importance": "中",
+    "headline": "医療放射線展 in TSUTAYAサンシャイン通り店",
+    "summary": "放射線に関する知識の普及啓発活動の一環として、令和8年度「医療放射線展」をTSUTAYAサンシャイン通り店1階ラウンジスペースにて下記の日程で開催いたします。 イベント参加は無料です 。",
+    "why": "",
+    "source": "香川県診療放射線技師会",
+    "url": "https://kagawart.jp/article/data.php?nid=511",
+    "track": "official",
+    "summary_tried": "2026-12-22"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "核医学",
+    "importance": "中",
+    "headline": "第43回放射性医薬品取り扱いガイドライン講習会のご案内",
+    "summary": "会員各位 第43回放射性医薬品取り扱いガイドライン講習会を以下のとおり開催いたします。 講習会の詳細は以下をご参照ください。 皆様のご参加を心よりお待ちしております。",
+    "why": "",
+    "source": "日本核医学技術学会",
+    "url": "https://jsnmt.org/news/%e7%ac%ac43%e5%9b%9e%e6%94%be%e5%b0%84%e6%80%a7%e5%8c%bb%e8%96%ac%e5%93%81%e5%8f%96%e3%82%8a%e6%89%b1%e3%81%84%e3%82%ac%e3%82%a4%e3%83%89%e3%83%a9%e3%82%a4%e3%83%b3%e8%ac%9b%e7%bf%92%e4%bc%9a%e3%81%ae/",
+    "track": "official",
+    "summary_tried": "2026-12-22"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "学術",
+    "importance": "中",
+    "headline": "［お知らせ］第54回日本放射線技術学会秋季学術大会 座長推薦優秀研究発表 - 日本放射線技術学会",
+    "summary": "",
+    "why": "",
+    "source": "日本放射線技術学会",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CNEQxRTZVYVcyNVk3cEM5XzlJdFRES2JmaGRHdGttc2NiM3Vlb29VYzBSbE5BM3NsbTBnM3pmb1p3RUwyYUdMRk5yM21ENDU1?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-22"
+  },
+  {
     "date": "2026-12-21",
     "category": "その他",
     "importance": "中",
@@ -2341,66 +2401,6 @@
     "why": "",
     "source": "日本放射線技術学会",
     "url": "https://www.jsrt.or.jp/data/news/70329/",
-    "track": "general",
-    "summary_tried": "2026-11-30"
-  },
-  {
-    "date": "2026-11-30",
-    "category": "学術",
-    "importance": "中",
-    "headline": "第42回日本診療放射線技師学術大会 オンデマンド配信期間延長について - 日本診療放射線技師会",
-    "summary": "JARTISが外部連携サービスetudesのPHPの脆弱性対応のため一時閉鎖中です。サービス再開の見通しは順次お知らせいたします。ご理解とご協力をお願いいたします。",
-    "why": "",
-    "source": "日本診療放射線技師会",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4NjE4c2ZMMUNoQ2g2WGdUamN5dEkxOVhGZkctRmdQUkhnVWtwM3ZISGpVZmpJdE1xdThPc29vaEUtN01UXzR5UEd0REc1ZFZpUkJF?oc=5",
-    "track": "official",
-    "summary_tried": "2026-11-30"
-  },
-  {
-    "date": "2026-11-30",
-    "category": "検診",
-    "importance": "低",
-    "headline": "プレスリリース：胸部X線画像診断支援AIは臨床環境に応じて異なる価値を発揮 ―「外来での見落としリスク低減」と「健診での読影効率化」を確認（PR TIMES） - 毎日新聞",
-    "summary": "エルピクセル株式会社（本社：東京都千代田区、代表取締役：鎌田富久、以下「エルピクセル」）と東京慈恵会医科大学（所在地：東京都港区、学長：松藤千弥）は、医師18名・計1,200症例のランダム化クロスオーバー読影試験により、胸部X線画像診断支援AIが臨床環境に応じて異なる価値を発揮す…",
-    "why": "",
-    "source": "毎日新聞",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VY0pMTkhyRmIxRHJiUWRvYURGWDlwWFZic0FfNUFXWTl4aTdXcjVvWWhuWnAwVkdZWl84UGFNRXFpMFRuV2Y5em44SDJONzdZdlFxdk1SME4taFVST1haS3ZXb00xRlpq?oc=5",
-    "track": "general",
-    "summary_tried": "2026-11-30"
-  },
-  {
-    "date": "2026-11-30",
-    "category": "検診",
-    "importance": "低",
-    "headline": "胸部X線診断支援AI、外来で感度向上 健診では読影時間短縮 - Dellows News",
-    "summary": "エルピクセル株式会社と東京慈恵会医科大学は、医師18名が計1,200症例を読影するランダム化クロスオーバー試験を実施し、胸部X線画像診断支援AIの効果を臨床環境別に検証した。外来を想定した環境ではAI…",
-    "why": "",
-    "source": "Dellows News",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0YmVyMDM5OHp0R0ZCVWNjZFVWM2NFZy1hSjE1UkFkU2Z0STBjNDg0cnAtZlZMZVNtQUF2ZWhmYUJjdVYxQmN3?oc=5",
-    "track": "general",
-    "summary_tried": "2026-11-30"
-  },
-  {
-    "date": "2026-11-30",
-    "category": "核医学",
-    "importance": "中",
-    "headline": "第43回放射性医薬品取り扱いガイドライン講習会オンライン開催について",
-    "summary": "第43回放射性医薬品取り扱いガイドライン講習会が令和9年2月1日～2月28日にかけてオンライン開催にて開催されることとなりました。詳細については下記のURL先をご覧いただき、必要な方はお申し込みください。",
-    "why": "",
-    "source": "日本核医学会",
-    "url": "https://jsnm.org/archives/10471/",
-    "track": "official",
-    "summary_tried": "2026-11-30"
-  },
-  {
-    "date": "2026-11-30",
-    "category": "超音波",
-    "importance": "低",
-    "headline": "サムスン、救急向け超音波診断装置を初公開へ　米放射線学会で - Chosunbiz",
-    "summary": "",
-    "why": "",
-    "source": "Chosunbiz",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NUU1FbFNva2J1eG9EVkJ2MFRxa3doSllmNXJKWmgzbFlpeDd5STl0TVFQaGoxaFBnME00dTVVbnRvYmwyaF9tM3BCVEhuTV9HY3MwUFhKUzg4UWxFRlpSUVU1Y1p4RGZvZHRXQTB4LUxLckJRMjdxUjBn0gGOAUFVX3lxTE8xNEpqUnhoOVpTNEJjd1lnVW5wdHNRWU5uWFpOME5TLVFVcXRLX2pROWxrOHNGajg0VEV3bFJTbkFLTXFrbXR4UEhPOVhULXREYWVmdy1pa3ZLWFdISlpqclVUWHJrV042cUNuZFhON0lXWkZwdkRlM1g5cWI4bUduVkp4Z2cyRTlvX1luUHc?oc=5",
     "track": "general",
     "summary_tried": "2026-11-30"
   }

@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-21T14:22+09:00",
+ "checked_at": "2026-12-22T04:31+09:00",
  "recruit_url": "https://kagawart.jp/recruit/",
  "news": [
   {
@@ -50,13 +50,6 @@
    "date": "2026-10-24",
    "source": "香川県診療放射線技師会",
    "category": "その他"
-  },
-  {
-   "headline": "PHP脆弱性に関するお知らせ",
-   "url": "https://kagawart.jp/article/data.php?nid=508",
-   "date": "2026-10-22",
-   "source": "香川県診療放射線技師会",
-   "category": "安全管理"
   }
  ],
  "recruit": [
