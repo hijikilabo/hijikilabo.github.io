@@ -10,6 +10,11 @@
   const localInput=iso=>new Date(Date.parse(iso)+9*3600000).toISOString().slice(0,16);
   const localIso=value=>{if(!value)throw Error('日時を入力してください');return value+':00+09:00';};
   const stamp=(iso,full=false)=>new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',...(full?{month:'numeric',day:'numeric'}:{}),hour:'2-digit',minute:'2-digit'}).format(new Date(iso));
+  // A day key (YYYY-MM-DD) as people read it; the year only when it is not this one.
+  function dayLabel(key){
+    const [y,m,d]=key.split('-').map(Number);
+    return (y===new Date(Date.now()+9*3600000).getUTCFullYear()?'':y+'年')+m+'月'+d+'日（'+'日月火水木金土'[new Date(Date.UTC(y,m-1,d)).getUTCDay()]+'）';
+  }
   const duration=min=>Math.floor(min/60)+'時間'+(min%60?min%60+'分':'');
   // Japanese product names have no spaces, so browsers split them anywhere
   // ("アサヒスーパードラ/イ"). Allow breaks only at natural boundaries
@@ -206,7 +211,18 @@
     $('pickerProducts').innerHTML=products.length?products.map(p=>`<button type="button" data-pick="${esc(p.id)}"><strong>${nameHTML(p.productName)}</strong><small>${p.volumeMl}mL / ${p.alcoholPercent}%${p.id===selectedId?' · 選択中':''}</small></button>`).join(''):'<p class="empty">選べるお酒がありません。<br>バーコードか手動で登録できます。削除した銘柄は設定から戻せます。</p>';
   }
   function timeline(drinks){
-    return drinks.length?[...drinks].sort((a,b)=>b.startedAt.localeCompare(a.startedAt)).map(d=>`<button type="button" class="logEntry" data-edit="${esc(d.id)}"><span class="logTime">${esc(stamp(d.startedAt))}</span><span class="logInfo"><strong>${nameHTML(d.snapshot.productName)}</strong><small>${d.snapshot.volumeMl}mL · ${d.snapshot.alcoholPercent}% · 1本 · ${decimal(d.pureAlcoholGrams)}g</small><small>${d.purchasePriceYen===null?'価格未入力':money(d.purchasePriceYen)}${d.allocation==='included'?' · 旧本数の内訳':''}</small></span><span class="chevron" aria-hidden="true">›</span></button>`).join(''):'<p class="empty">まだ記録はありません。<br>飲み始めに、ひとタップ。</p>';
+    return drinks.length?[...drinks].sort((a,b)=>b.startedAt.localeCompare(a.startedAt)).map(d=>`<div class="logRow"><button type="button" class="logEntry" data-edit="${esc(d.id)}"><span class="logTime">${esc(stamp(d.startedAt))}</span><span class="logInfo"><strong>${nameHTML(d.snapshot.productName)}</strong><small>${d.snapshot.volumeMl}mL · ${d.snapshot.alcoholPercent}% · 1本 · ${decimal(d.pureAlcoholGrams)}g</small><small>${d.purchasePriceYen===null?'価格未入力':money(d.purchasePriceYen)}${d.allocation==='included'?' · 旧本数の内訳':''}</small></span><span class="chevron" aria-hidden="true">›</span></button><button type="button" class="logDelete danger write" data-drink-delete="${esc(d.id)}" aria-label="${esc(stamp(d.startedAt))}の${esc(d.snapshot.productName)}を削除">削除</button></div>`).join(''):'<p class="empty">まだ記録はありません。<br>飲み始めに、ひとタップ。</p>';
+  }
+  // Deleting asks first, and can still be taken back with 取り消す.
+  function deleteDrink(did){
+    ensureWrite();const d=state.drinks.find(x=>x.id===did);if(!d)throw Error('記録が見つかりません');
+    if(!confirm(stamp(d.startedAt,true)+'の「'+d.snapshot.productName+'」1本を削除しますか？'))return false;
+    commit(B.remove(state,did),'1本の記録を削除しました。','1本を削除しました');return true;
+  }
+  function deleteSession(sid){
+    ensureWrite();const s=state.sessions.find(x=>x.id===sid);if(!s)throw Error('セッションが見つかりません');
+    if(!confirm(stamp(s.startedAt,true)+'からの飲酒（'+B.sessionSummary(state,sid).count+'本）をまるごと削除しますか？'))return false;
+    commit(B.removeSession(state,sid),'この飲酒の記録を削除しました。','飲酒の記録を削除しました');return true;
   }
   function sessionHTML(s){
     const summary=B.sessionSummary(state,s.id),estimate=summary.estimate;
@@ -269,9 +285,9 @@
     for(const d of state.drinks){const key=B.recordDay(d);if(!byDay.has(key))byDay.set(key,[]);byDay.get(key).push(d);}
     const days=[...new Set([...Object.keys(state.countOnlyRecords),...byDay.keys()])].sort().reverse();
     const moreDays=days.length>historyLimit?`<button class="wide subtle" data-more="history">さらに${Math.min(HISTORY_PAGE,days.length-historyLimit)}日分を表示（残り${days.length-historyLimit}日）</button>`:'';
-    $('history').innerHTML=days.length?days.slice(0,historyLimit).map(day=>{const a=B.aggregate(state,k=>k===day);return `<div class="historyDay"><div class="row"><h3>${esc(day)} · ${a.count}本</h3>${usesCountOnly()?`<button class="textButton" data-count="${day}">本数を修正</button>`:''}</div>${a.unknownDetails?'<p class="hint">本数のみ '+a.unknownDetails+'本。商品・アルコール量は未確認です。</p>':''}<div class="timeline">${timeline(byDay.get(day)||[])}</div></div>`;}).join('')+moreDays:'<p class="empty">記録したお酒は、ここに並びます。</p>';
+    $('history').innerHTML=days.length?days.slice(0,historyLimit).map(day=>{const a=B.aggregate(state,k=>k===day);return `<div class="historyDay"><div class="row"><h3>${esc(dayLabel(day))} · ${a.count}本</h3>${usesCountOnly()?`<button class="textButton" data-count="${day}">本数を修正</button>`:''}</div>${a.unknownDetails?'<p class="hint">本数のみ '+a.unknownDetails+'本。商品・アルコール量は未確認です。</p>':''}<div class="timeline">${timeline(byDay.get(day)||[])}</div></div>`;}).join('')+moreDays:'<p class="empty">記録したお酒は、ここに並びます。</p>';
     const moreSessions=state.sessions.length>sessionLimit?`<button class="wide subtle" data-more="sessions">さらに表示（残り${state.sessions.length-sessionLimit}件）</button>`:'';
-    $('sessionHistory').innerHTML=state.sessions.length?[...state.sessions].sort((a,b)=>b.startedAt.localeCompare(a.startedAt)).slice(0,sessionLimit).map(s=>`<details class="sessionItem"><summary>${esc(stamp(s.startedAt,true))}から · ${B.sessionSummary(state,s.id).count}本 · ${s.finishedAt?'終了':'終了未記録'}</summary>${sessionHTML(s)}<p class="hint">${s.finishedAt?'飲酒終了 '+esc(stamp(s.finishedAt,true)):'終了日時はまだ保存されていません。'}</p><button data-session="${esc(s.id)}">開始・終了日時を修正</button></details>`).join('')+moreSessions:'<p class="hint">旧記録は日別履歴に保持しています。セッションは推測で作りません。</p>';
+    $('sessionHistory').innerHTML=state.sessions.length?[...state.sessions].sort((a,b)=>b.startedAt.localeCompare(a.startedAt)).slice(0,sessionLimit).map(s=>`<details class="sessionItem"><summary>${esc(stamp(s.startedAt,true))}から · ${B.sessionSummary(state,s.id).count}本 · ${s.finishedAt?'終了':'終了未記録'}</summary>${sessionHTML(s)}<p class="hint">${s.finishedAt?'飲酒終了 '+esc(stamp(s.finishedAt,true)):'終了日時はまだ保存されていません。'}</p><button data-session="${esc(s.id)}">開始・終了日時を修正</button> <button type="button" class="danger write" data-session-delete="${esc(s.id)}">この飲酒をまるごと削除</button></details>`).join('')+moreSessions:'<p class="hint">旧記録は日別履歴に保持しています。セッションは推測で作りません。</p>';
     $('countDay').max=B.currentDay(state);
   }
   function renderAnalysis(){
@@ -358,7 +374,7 @@
     let html=['日','月','火','水','木','金','土'].map(d=>'<span class="dow">'+d+'</span>').join('')+'<span></span>'.repeat(first);
     for(let d=1;d<=last;d++){const key=cursor+'-'+String(d).padStart(2,'0'),a=B.aggregate(state,k=>k===key);html+=`<button data-day="${key}" class="${a.recordedDays?'has':''}" aria-label="${key} ${a.count}本">${d}<b>${a.recordedDays?a.count+'本':'–'}</b></button>`;}
     $('calendar').innerHTML=html;
-    $('calendarDetail').innerHTML=selectedDay?`<h3 style="margin-top:14px">${selectedDay} · ${B.aggregate(state,k=>k===selectedDay).count}本</h3>`+timeline(state.drinks.filter(d=>B.recordDay(d)===selectedDay)):'';
+    $('calendarDetail').innerHTML=selectedDay?`<h3 style="margin-top:14px">${dayLabel(selectedDay)} · ${B.aggregate(state,k=>k===selectedDay).count}本</h3>`+timeline(state.drinks.filter(d=>B.recordDay(d)===selectedDay)):'';
   }
   // Features kept for data from earlier versions. New users never see them;
   // anyone with such data (or who has used them) keeps full access.
@@ -459,7 +475,7 @@
     bulkSelected.clear();const valid=validBulkPeriod(),all=valid?bulkPriceRecords():[],records=all.slice(0,100);
     $('bulkPriceFilterError').hidden=valid;
     $('bulkPriceFilterError').textContent='開始日が終了日以前になるように、期間を入力してください。';
-    $('bulkPriceRecords').innerHTML=records.length?records.map(d=>`<label class="bulkPriceRow"><input type="checkbox" data-price-record="${esc(d.id)}"><span>${nameHTML(d.snapshot.productName)}<small>${esc(B.recordDay(d))} ${esc(stamp(d.startedAt))} · ${d.snapshot.volumeMl}mL / ${d.snapshot.alcoholPercent}%</small></span></label>`).join(''):valid?'<p class="hint">この条件の価格未入力の記録はありません。</p>':'';
+    $('bulkPriceRecords').innerHTML=records.length?records.map(d=>`<label class="bulkPriceRow"><input type="checkbox" data-price-record="${esc(d.id)}"><span>${nameHTML(d.snapshot.productName)}<small>${esc(dayLabel(B.recordDay(d)))} ${esc(stamp(d.startedAt))} · ${d.snapshot.volumeMl}mL / ${d.snapshot.alcoholPercent}%</small></span></label>`).join(''):valid?'<p class="hint">この条件の価格未入力の記録はありません。</p>':'';
     $('bulkPriceCount').textContent=valid?all.length+'本が未入力'+(all.length>100?' / 最新100本を表示。期間で絞り込めます。':''):'';
     $('bulkSelectVisible').disabled=!records.length;
     $('bulkPriceError').hidden=true;
@@ -507,6 +523,8 @@
       if(button.dataset.productDelete)commit(B.archiveProduct(state,button.dataset.productDelete),'銘柄を一覧から削除しました。過去の飲酒記録は残っています。「削除した銘柄」から元に戻せます。','銘柄を一覧から削除しました');
       if(button.dataset.productRestore)commit(B.archiveProduct(state,button.dataset.productRestore,false),'銘柄を一覧に戻しました。');
       if(button.dataset.session)openSession(button.dataset.session);
+      if(button.dataset.drinkDelete)deleteDrink(button.dataset.drinkDelete);
+      if(button.dataset.sessionDelete)deleteSession(button.dataset.sessionDelete);
       if(button.dataset.more==='history'){historyLimit+=HISTORY_PAGE;renderHistory();}
       if(button.dataset.more==='sessions'){sessionLimit+=SESSION_PAGE;renderHistory();}
       if(button.dataset.day){selectedDay=button.dataset.day;renderCalendar();}
@@ -529,11 +547,13 @@
   $('dismissFeedback').onclick=()=>{noticeDismissed=true;renderFeedback();};
   $('undoBtn').onclick=()=>guard(()=>{if(!undo)return;if(B.serialize(state)!==undo.after)throw Error('記録が変わったため取り消せません。履歴から修正してください');const before=undo.before;busyUntil=0;commit(before,'直前の操作を取り消しました。');});
   $('reviewActive').onclick=()=>guard(()=>openSession(B.activeSession(state)?.id));
-  $('finishAtLast').onclick=()=>guard(()=>{
-    const s=B.activeSession(state);if(!s)return;
-    const last=state.drinks.filter(d=>d.sessionId===s.id).reduce((a,d)=>!a||d.startedAt>a.startedAt?d:a,null);
+  const lastCan=s=>state.drinks.filter(d=>d.sessionId===s.id).reduce((a,d)=>!a||d.startedAt>a.startedAt?d:a,null);
+  function finishAtLast(){
+    const s=B.activeSession(state);if(!s){note('飲酒中の記録はありません。');return;}
+    const last=lastCan(s);
     commit(B.finish(state,last?last.startedAt:s.startedAt,s.id),'最後の1本の時刻で飲酒の終了を記録しました。','飲酒を終了しました');
-  });
+  }
+  $('finishAtLast').onclick=()=>guard(finishAtLast);
   $('allProducts').onclick=()=>guard(()=>{ensureWrite();renderPicker();open('productPicker');});
   for(const id of ['manualProduct','pickerManual','newProduct'])$(id).onclick=()=>guard(()=>openProduct());
   $('lookupJan').onclick=()=>guard(lookupJan,'productError');
@@ -555,7 +575,8 @@
     if(product.productName!==editSnapshot.productName||product.volumeMl!==editSnapshot.volumeMl||product.alcoholPercent!==editSnapshot.alcoholPercent){product.janCode='';product.caloriesKcal=null;product.sugarGrams=null;product.source='';}
     commit(B.editDrink(state,editingDrinkId,{product,startedAt:when,purchasePriceYen:optional('editPrice'),detachIncluded:$('detachIncluded').checked}),'この1本の記録を更新しました。','記録を編集しました');close('editDialog');
   },'editError');};
-  $('deleteDrink').onclick=()=>guard(()=>{commit(B.remove(state,editingDrinkId),'詳細記録を削除しました。旧本数の内訳の場合、元の本数は保持します。','詳細記録を削除しました');close('editDialog');},'editError');
+  $('deleteDrink').onclick=()=>guard(()=>{if(deleteDrink(editingDrinkId))close('editDialog');},'editError');
+  $('deleteSession').onclick=()=>guard(()=>{if(deleteSession(editingSessionId))close('sessionDialog');},'sessionError');
   $('sessionEditForm').onsubmit=event=>{event.preventDefault();guard(()=>{
     const s=state.sessions.find(x=>x.id===editingSessionId);
     const start=$('sessionStartedAt').value===localInput(s.startedAt)?s.startedAt:localIso($('sessionStartedAt').value);
@@ -644,6 +665,20 @@
   window.addEventListener('pageshow',event=>{if(event.persisted)location.reload();});
   document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&state){renderHome();if(M&&!applyingUpdate&&Date.now()-lastUpdateCheck>300000)checkUpdates();}});
   setInterval(()=>{if(state&&currentView==='home'&&!document.querySelector('dialog[open]'))renderHome();},30000);
+  // The iOS app calls this for its notification buttons and the home screen
+  // quick action: "add" records one can (of the last one while drinking),
+  // "finish" ends the session at the last can.
+  window.kanlogAction=action=>{
+    if(!state||(action!=='add'&&action!=='finish'))return false;
+    switchView('home');
+    guard(()=>{
+      if(action==='finish'){finishAtLast();return;}
+      const active=B.activeSession(state),last=active&&lastCan(active);
+      if(last&&availableProducts().some(p=>p.id===last.productId)){selectedId=last.productId;renderHome();}
+      quick(!active);
+    });
+    return true;
+  };
   showUpdateResult();
   if(M)checkUpdates();
   if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('./sw.js').then(value=>{registration=value;}).catch(()=>note('オフライン用の準備ができませんでした。通信のある状態で再読み込みしてください。',true));
