@@ -586,6 +586,15 @@
   },'sessionError');};
   $('bulkPrices').onclick=()=>guard(openBulkPrices);
   for(const id of ['bulkPriceProduct','bulkPriceFrom','bulkPriceTo'])$(id).onchange=renderBulkPrices;
+  // Prices stop at 4 digits, so a child tapping the keys cannot leave a huge one.
+  // Saved data is not restricted, or an old large value would stop the app loading.
+  document.addEventListener('input',e=>{const el=e.target;if(el.matches('[data-yen]')&&Number(el.value)>9999){el.value=el.value.replace(/\..*/,'').slice(0,4);if(el.id==='bulkPriceValue')renderBulkSelection();}});
+  $('clearPrices').onclick=()=>guard(()=>{
+    ensureWrite();
+    if(!state.drinks.some(d=>d.purchasePriceYen!==null)&&!state.products.some(p=>p.referencePriceYen!==null))throw Error('消す値段がありません。');
+    if(!confirm('登録した値段（各記録の購入価格と、銘柄の参考単価）をすべて消しますか？本数や日時の記録は残ります。'))return;
+    commit(B.clearPrices(state),'値段をすべて消しました。','値段をすべて消しました');
+  });
   $('bulkPriceValue').oninput=renderBulkSelection;
   $('bulkPriceRecords').onchange=event=>{const id=event.target.dataset.priceRecord;if(!id)return;if(event.target.checked)bulkSelected.add(id);else bulkSelected.delete(id);renderBulkSelection();};
   $('bulkClearSelection').onclick=()=>{bulkSelected.clear();for(const input of $('bulkPriceRecords').querySelectorAll('input'))input.checked=false;renderBulkSelection();};

@@ -224,6 +224,13 @@
     next.sessions=next.sessions.filter(s=>s.id!==sid);
     return canonical(next);
   }
+  // Forgets every entered price (cans and registered drinks); the records stay.
+  function clearPrices(state){
+    const next=canonical(state),now=new Date().toISOString();
+    for(const d of next.drinks)if(d.purchasePriceYen!==null){d.purchasePriceYen=null;d.updatedAt=now;}
+    for(const p of next.products)p.referencePriceYen=null;
+    return canonical(next);
+  }
   function recordDay(drink){return dayKey(drink.startedAt,drink.dayStartHour??0);}
   function currentDay(state,when=new Date().toISOString()){return dayKey(when,state.settings.dayStartHour??0);}
   function activeSession(state){return state.sessions.find(s=>!s.finishedAt)||null;}
@@ -447,5 +454,5 @@
       }
     };
   }
-  return {DEFAULTS,normalizeJan,empty,encode,migrate,canonical,product,fingerprint,pure,dayKey,recordDay,currentDay,activeSession,sessionSummary,estimate,saveProduct,archiveProduct,canConsolidateProducts,duplicateProductCandidates,consolidateProducts,recentProducts,addFromProduct,editSession,editDrink,setDrinkPrices,addPast,validDay,add,aggregate,weekStart,trend,setDailyTotal,remove,removeSession,finish,decode,merge,serialize,csv,repository};
+  return {DEFAULTS,normalizeJan,empty,encode,migrate,canonical,product,fingerprint,pure,dayKey,recordDay,currentDay,activeSession,sessionSummary,estimate,saveProduct,archiveProduct,canConsolidateProducts,duplicateProductCandidates,consolidateProducts,recentProducts,addFromProduct,editSession,editDrink,setDrinkPrices,addPast,validDay,add,aggregate,weekStart,trend,setDailyTotal,remove,removeSession,clearPrices,finish,decode,merge,serialize,csv,repository};
 });
