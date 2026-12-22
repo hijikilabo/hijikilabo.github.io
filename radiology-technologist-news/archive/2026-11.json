@@ -108,6 +108,80 @@
   "summary_tried": "2026-12-01"
  },
  {
+  "date": "2026-11-30",
+  "category": "その他",
+  "importance": "中",
+  "headline": "［案内板］第43回JIRA発表会（動画配信）のご案内",
+  "summary": "JIRA会員企業による新製品・新技術に関する講演会「第43回JIRA発表会」の動画が配信されています。今回は、各社の新製品や最新技術について、全14演題の講演をご視聴いただけます。ぜひご覧ください。なお、動画の視聴には、JIRAカンファレンス・パークへのユーザ登録が必要です。",
+  "why": "",
+  "source": "日本放射線技術学会",
+  "url": "https://www.jsrt.or.jp/data/news/70858/",
+  "track": "general",
+  "summary_tried": "2026-12-01"
+ },
+ {
+  "date": "2026-11-30",
+  "category": "マンモグラフィ",
+  "importance": "中",
+  "headline": "MIRAY1第3期メンバー募集のお知らせについて",
+  "summary": "MIRAY1では、施設・地域・専門領域を越えて交流し、若手乳腺診療者の学びとキャリア形成、次世代の人材育成にともに取り組む第3期メンバーを募集いたします。",
+  "why": "",
+  "source": "日本乳癌学会",
+  "url": "https://www.jbcs.gr.jp/modules/info/index.php?content_id=319",
+  "track": "general",
+  "summary_tried": "2026-12-01"
+ },
+ {
+  "date": "2026-11-30",
+  "category": "MRI",
+  "importance": "中",
+  "headline": "1月30日(土) 第31回東京MAGNETOM研究会開催のご案内",
+  "summary": "第31回 東京MAGNETOM研究会を2027年1月30日（土）13：00〜 開催します！今回も現地参加（ ゲートシティ大崎B1F ホールA ）とWEBの Hybrid 形式で開催いたします。現地参加者には資料を配布します。",
+  "why": "",
+  "source": "MRIfan.net",
+  "url": "https://mrifan.net/blog/23329",
+  "track": "official",
+  "summary_tried": "2026-12-01",
+  "event_date": "2027-01-30",
+  "event_kind": "開催",
+  "event_place": "東京"
+ },
+ {
+  "date": "2026-11-30",
+  "category": "安全管理",
+  "importance": "高",
+  "headline": "医療機器の回収(クラスII)：血管造影X線診断装置 Azurion(据置型デジタル式循環器用X線透視診断装置)",
+  "summary": "株式会社フィリップス・ジャパン",
+  "why": "自施設に該当する機器・薬剤がないか確認しておきましょう。",
+  "source": "PMDA",
+  "url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13062",
+  "track": "official"
+ },
+ {
+  "date": "2026-11-30",
+  "category": "AI",
+  "importance": "低",
+  "headline": "エルピクセル、慈恵医大などと胸部X線画像診断支援AIを検証 外来の病変検出感度7.8ポイント向上 - 医療テックニュース",
+  "summary": "エルピクセル（東京・千代田区）は11月30日、東京慈恵会医科大学（東京・港区）と、胸部X線画像診断支援AIの効果を検証した研究結果を発表した。医師18人が計1200症例を読影した試験で、外来を想定した環境ではAIの併用によって病変の検出感度が84.6％から92.4％に向上した。",
+  "why": "",
+  "source": "医療テックニュース",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FbmpYRmJ3S1RJQVEwbmQyc09VOUE3ZTVLdmlXRDJrT0tTbjYxYmFhZ1BtcFFLSFpFb1JiUmlaQVE2SzRmYWs3R0lOaXkyU3JQMk1EZmdoTlQ4N0ZPcjhkaTRBRFc?oc=5",
+  "track": "general",
+  "summary_tried": "2026-12-01"
+ },
+ {
+  "date": "2026-11-30",
+  "category": "検診",
+  "importance": "中",
+  "headline": "第66回総会時第12回胃がん検診専門技師研修会プログラムのご案内",
+  "summary": "第66回総会時 の第12回胃がん検診専門技師研修会は、「オンデマンド配信」で開催いたします。 ご周知のとおり、胃がん検診専門技師認定の更新では、 本学会専門技師研修会の10単位取得が必修 となっておりますので、奮ってご参加いただきますようお願い申し上げます。",
+  "why": "",
+  "source": "日本消化器がん検診学会",
+  "url": "https://www.jsgcs.or.jp/news/archives/1159",
+  "track": "general",
+  "summary_tried": "2026-12-01"
+ },
+ {
   "date": "2026-11-29",
   "category": "その他",
   "importance": "低",
@@ -321,6 +395,18 @@
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KMjJiVWdNeGxPUXQzOUdtSFFQRGs0bFpaTHM5NkNBaVNlUnNRUGNBU193Zi1TNTN5cW9qaDV1UXNudkViOG8tZV90OWx0TXhVY2UyNUxLYTJXd0toWWdaeg?oc=5",
   "track": "general",
   "summary_tried": "2026-11-25"
+ },
+ {
+  "date": "2026-11-25",
+  "category": "その他",
+  "importance": "中",
+  "headline": "[TRS] ASCI 2027 & TRC 2027",
+  "summary": "",
+  "why": "",
+  "source": "日本医学放射線学会",
+  "url": "https://www.radiology.jp/member_info/trs.html",
+  "track": "general",
+  "summary_tried": "2026-12-01"
  },
  {
   "date": "2026-11-24",
