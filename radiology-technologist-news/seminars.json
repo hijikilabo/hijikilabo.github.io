@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-22T04:31+09:00",
+ "checked_at": "2026-12-22T14:11+09:00",
  "items": [
   {
    "title": "告示研修（基礎研修）",
@@ -251,18 +251,6 @@
    "place": "JART"
   },
   {
-   "title": "大阪府診療放射線技師会マンモグラフィ技術講習会",
-   "url": "https://www.qabcs.or.jp/mmg_g/schedule/270313_osaka.html",
-   "kind": "精中機構",
-   "status": "",
-   "event_start": "2027-03-13",
-   "event_end": "2027-03-13",
-   "apply_start": "",
-   "apply_end": "",
-   "place": "大阪",
-   "category": "マンモグラフィ"
-  },
-  {
    "title": "第103回西播画像研究会開催のお知らせ",
    "url": "https://plaza.umin.ac.jp/~JMRTS/dl/nishiharima103kai.pdf",
    "kind": "JMRTS",
@@ -274,54 +262,6 @@
    "place": "",
    "category": "MRI",
    "source": "日本磁気共鳴専門技術者認定機構"
-  },
-  {
-   "title": "第24回乳房超音波技術画像試験",
-   "url": "https://www.qabcs.or.jp/us/schedule_us_test_g/270313_fukuoka.html",
-   "kind": "精中機構",
-   "status": "",
-   "event_start": "2027-03-13",
-   "event_end": "2027-03-13",
-   "apply_start": "",
-   "apply_end": "",
-   "place": "福岡",
-   "category": "超音波"
-  },
-  {
-   "title": "第41回乳房超音波技術講習会",
-   "url": "https://www.qabcs.or.jp/us/schedule_us_g/270313_fukuoka.html",
-   "kind": "精中機構",
-   "status": "",
-   "event_start": "2027-03-13",
-   "event_end": "2027-03-13",
-   "apply_start": "",
-   "apply_end": "",
-   "place": "福岡",
-   "category": "超音波"
-  },
-  {
-   "title": "第53回乳房超音波技術更新講習会",
-   "url": "https://www.qabcs.or.jp/us/schedule_us_update_g/270313_fukuoka.html",
-   "kind": "精中機構",
-   "status": "",
-   "event_start": "2027-03-13",
-   "event_end": "2027-03-13",
-   "apply_start": "",
-   "apply_end": "",
-   "place": "福岡",
-   "category": "超音波"
-  },
-  {
-   "title": "第３回京都乳房超音波技術講習会",
-   "url": "https://www.qabcs.or.jp/us/schedule_us_g/270321_kyoto.html",
-   "kind": "精中機構",
-   "status": "",
-   "event_start": "2027-03-21",
-   "event_end": "2027-03-21",
-   "apply_start": "",
-   "apply_end": "",
-   "place": "京都",
-   "category": "超音波"
   },
   {
    "title": "第7回肝MRエラストグラフィ撮像技術講習会開催のお知らせ",

@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-22",
+    "category": "超音波",
+    "importance": "中",
+    "headline": "「超音波診断講習会（消化器）」現地参加登録の開始について",
+    "summary": "「超音波診断講習会（消化器）」現地参加登録を開始いたしました。現地参加申込は2027年3月1日（月）23：59…",
+    "why": "",
+    "source": "日本超音波医学会",
+    "url": "https://www.jsum.or.jp/members/news/20261222/?utm_source=rss&utm_medium=rss&utm_campaign=20261222",
+    "track": "general",
+    "summary_tried": "2026-12-22"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "核医学",
+    "importance": "低",
+    "headline": "PETでがんの位置を捉えるRefleXionに1億3,000万ドル、次世代治療装置へ - アドバンスドテクノロジーX株式会社",
+    "summary": "RefleXion Medicalが1億3,000万ドルを調達。PET信号で腫瘍の位置を捉え、放射線の照射を制御する仕組み、次世代機の性能向上、現在の治療対象と審査中の機能、商用展開に向けた方針を解説する。",
+    "why": "",
+    "source": "アドバンスドテクノロジーX株式会社",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tRVBIcXZaT1AzeldIUDRmRS03RXNKbEFiTXBsVS11VzNmbmNydFhPNHRETkRTeVo0NGdZY0ZwcFRuSmFTLTU0bEMzN2NjWHA4T2NEdW5DMA?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-22"
+  },
+  {
     "date": "2026-11-30",
     "category": "核医学",
     "importance": "中",
@@ -2379,29 +2403,5 @@
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FbmpYRmJ3S1RJQVEwbmQyc09VOUE3ZTVLdmlXRDJrT0tTbjYxYmFhZ1BtcFFLSFpFb1JiUmlaQVE2SzRmYWs3R0lOaXkyU3JQMk1EZmdoTlQ4N0ZPcjhkaTRBRFc?oc=5",
     "track": "general",
     "summary_tried": "2026-12-01"
-  },
-  {
-    "date": "2026-11-30",
-    "category": "検診",
-    "importance": "低",
-    "headline": "胸部X線画像診断支援AIは臨床環境に応じて異なる価値を発揮 ―「外来での見落としリスク低減」と「健診での読影効率化」を確認 - Infoseek",
-    "summary": "[画像1:https://prcdn.freetls.fastly.net/release_image/10005…",
-    "why": "",
-    "source": "Infoseek",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMMFpNVUpONU9hSGdLX2xScnpwR2p1bnhsNDk0cU9IMWRGLW0xaFBjSTFzTTFWN1YyNngwa2tfUlVnSG1UMHRfbzk4M2xVMjZtdlVrYmRDMy1qejZVTFRzT2otTGtYV3JDd2tDYlBFcURydw?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-01"
-  },
-  {
-    "date": "2026-11-30",
-    "category": "安全管理",
-    "importance": "中",
-    "headline": "［お知らせ-再掲］2026年度医療安全フォーラム on Web「医療安全のパラダイムシフト 〜VTA・焦り・Safety-II〜」",
-    "summary": "",
-    "why": "",
-    "source": "日本放射線技術学会",
-    "url": "https://www.jsrt.or.jp/data/news/70329/",
-    "track": "general",
-    "summary_tried": "2026-11-30"
   }
 ]

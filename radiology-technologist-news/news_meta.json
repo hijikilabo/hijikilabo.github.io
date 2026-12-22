@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-22T04:31+09:00",
-  "added": 5,
+  "checked_at": "2026-12-22T14:11+09:00",
+  "added": 4,
   "total": 200,
   "sources": {
     "医療機能評価機構": {
@@ -23,11 +23,11 @@
     },
     "日本核医学会": {
       "listed": 10,
-      "picked": 4,
+      "picked": 3,
       "last_ok": "2026-12-22"
     },
     "厚生労働省": {
-      "listed": 164,
+      "listed": 155,
       "picked": 0,
       "last_ok": "2026-12-22"
     },
@@ -59,7 +59,7 @@
     "愛媛県診療放射線技師会": {
       "listed": 0,
       "picked": 0,
-      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1797881404\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1797881404\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
+      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1797916240\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1797916240\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
       "last_ok": "2026-11-28",
       "failing_since": "2026-11-28",
       "failing_days": 25,
@@ -107,7 +107,7 @@
     },
     "日本核医学技術学会": {
       "listed": 10,
-      "picked": 1,
+      "picked": 0,
       "last_ok": "2026-12-22"
     },
     "日本CT技術学会": {
@@ -252,8 +252,8 @@
       "last_ok": "2026-12-22"
     },
     "要約": {
-      "tried": 2,
-      "filled": 2,
+      "tried": 1,
+      "filled": 1,
       "remaining": 0
     },
     "香川県技師会の予定表": {
@@ -277,12 +277,14 @@
       "last_ok": "2026-12-22"
     },
     "精中機構の講習会": {
-      "listed": 5,
-      "last_ok": "2026-12-22"
+      "listed": 0,
+      "last_ok": "2026-12-22",
+      "failing_since": "2026-12-22",
+      "failing_days": 1
     },
     "技師会の研修一覧": {
-      "listed": 33,
-      "upcoming": 28,
+      "listed": 28,
+      "upcoming": 23,
       "last_ok": "2026-12-22"
     },
     "香川県技師会のお知らせ(別枠)": {
