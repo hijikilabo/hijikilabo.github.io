@@ -1,6 +1,30 @@
 [
   {
     "date": "2026-12-23",
+    "category": "放射線治療",
+    "importance": "低",
+    "headline": "放射線治療計画支援AIでクラスIII医療機器の承認を取得したアイラト、地方の病院への導入を優先 - 日経バイオテクONLINE",
+    "summary": "東北大学発スタートアップのアイラト（仙台市、木村祐利代表取締役、角谷倫之代表取締役）は、がんに対する放射線治療の一種である強度変調放射線治療（Intensity Modulated Radiation Therapy：IMRT）に必要な治療計画の作成を人工知能（AI）で支援するソ…",
+    "why": "",
+    "source": "日経バイオテクONLINE",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00MllBU1BsSFl0OXZia1d3b05XdnZ3TmZ6NXROYS1xcWh3OG1xTnpGQUg5V3V2WlktU3M5R2lCbFd5MFBmdzh4NGdobHFwRHZ6OG81UGhEMlhqZ3M1czk0enh6YjFKZw?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-23"
+  },
+  {
+    "date": "2026-12-23",
+    "category": "その他",
+    "importance": "低",
+    "headline": "「放射線装置導入を」 基幹病院 名護議会意見書 - 沖縄タイムス社",
+    "summary": "【名護】名護市議会（宮城さゆり議長）は２２日の１２月定例会最終本会議で、整備が進む公立沖縄北部医療センター（北部基幹病院）の開業時から「がん放射線治療装置」の導入を求める意見書と決議の両案を全会一致で可決した。",
+    "why": "",
+    "source": "沖縄タイムス社",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90RU5aaXJfTE9aa0JqbHdTM3VETGtDcGFDd09nejhjc2x0bTRKM2JFTzRoSnJENEozbzl4Ry1KanRla3B4c1pVWlM3a3pQR0I2eDZDSXVRUkMzZzBUc2c?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-23"
+  },
+  {
+    "date": "2026-12-23",
     "category": "マンモグラフィ",
     "importance": "低",
     "headline": "「はさまない」MRI乳がん検診を全国へ。DWIBS法開発者・高原太郎の歩みを『月刊新医療』がCOVER STORYで紹介 - ニコニコニュース",
@@ -2375,30 +2399,6 @@
     "why": "",
     "source": "中日新聞Web",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rMXVwYmNma1ozbTFVWnVEblhwQ0cyazBsd2lBVGdoV19KNUx5R1hkOERCQy0yMkw3MndhOFZsUzZoWC1KTmdVWFZyTnVZTllDampyag?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-01"
-  },
-  {
-    "date": "2026-12-01",
-    "category": "診療報酬・補助金",
-    "importance": "中",
-    "headline": "日本医学放射線学会 国際人材育成助成金制度 - 日本医学放射線学会",
-    "summary": "本助成制度は、世界の専門家が集う学術集会において講演・口頭発表を行う日本の若手研究者・専門人材を支援し、研究成果の国際発信と学術交流を促進することを目的としています。",
-    "why": "",
-    "source": "日本医学放射線学会",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45cWZpQlc3RzFjazdST0dwZWx3X0FSLWFLMmlVX2kybTBOSFV1X0FXelF2OWtvSW9mV1RjeDhOeU1kWGRNdnNidS1ETGlKR1Ywa3ZRRWxpMDdIdFhfZndVRU1FZ09IME1FTS12Vk5faG5WelU?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-01"
-  },
-  {
-    "date": "2026-12-01",
-    "category": "その他",
-    "importance": "中",
-    "headline": "放射線対策委託費 （放射線健康リスク評価コードの開発）事業 - 原子力規制委員会",
-    "summary": "",
-    "why": "",
-    "source": "原子力規制委員会",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44cHVoUG54VFZFdVlhRXVwS0hlSkprQndfM0x4d1BtLUJUanVVSl9BSVJVVkFpMnZnQ19iYUE4dnVwc00zeVlCbU1udFhvcGtmS0E?oc=5",
     "track": "general",
     "summary_tried": "2026-12-01"
   }
