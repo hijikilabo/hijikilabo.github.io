@@ -112,3 +112,8 @@ h1, h2, .pageTitle, .estimateTime, .metric strong { color: var(--green); }
 .themeOptions button img { border-radius: 14px; }
 .themeOptions button[aria-pressed="true"] { background: var(--soft); border-color: var(--green); box-shadow: inset 0 0 0 1px var(--green); }
 #themeStatus { margin: 10px 0 0; }
+.quickPicks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0 4px}.quickPicks[hidden]{display:none}
+.controlCard .quickPick{min-height:56px;padding:6px 8px;border-radius:14px;font-size:13px;line-height:1.35;background:transparent;color:var(--hero-ink);border:1px solid var(--line)}
+.controlCard .quickPick span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.controlCard .quickPick.selected{background:var(--hero-ink);color:var(--hero-bg);border-color:var(--hero-ink);font-weight:750}
+.monthToggle{display:flex;justify-content:space-between;width:100%;margin:12px 0}

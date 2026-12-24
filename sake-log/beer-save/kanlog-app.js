@@ -47,8 +47,9 @@
   let duplicatePair=null,noticeDismissed=false,noticeTimer=null;
   let imported=null,undo=null,blocked=false,busyUntil=0,currentView='home',cursor=null,selectedDay=null,trendMetric='count',trendPicked=null,trendData=null;
   // Years of history render in pages so startup and saving stay quick.
-  const HISTORY_PAGE=30,SESSION_PAGE=20;
-  let historyLimit=HISTORY_PAGE,sessionLimit=SESSION_PAGE;
+  const RECENT_DAYS=7,SESSION_PAGE=20;
+  const openMonths=new Set();
+  let sessionLimit=SESSION_PAGE;
   // A second "+1" soon after the last can asks for one more tap, so a double
   // tap or pocket press does not silently record extra cans.
   const RAPID_ADD_MS=60000,CONFIRM_WINDOW_MS=5000,CONFIRM_DELAY_MS=400,IDLE_SESSION_MS=3600000;
@@ -249,7 +250,8 @@
     $('dayBoundaryHint').textContent=(state.settings.dayStartHour?state.settings.dayStartHour+'時区切り · ':'')+day.slice(5).replace('-',' / ');
     $('todayMetrics').innerHTML=`<div class="metric"><small>飲んだ本数</small><strong>${a.count}<span>本</span></strong><small>${a.unknownDetails?'うち銘柄未登録 '+a.unknownDetails+'本':'本日の合計'}</small></div><div class="metric"><small>純アルコール</small><strong>${a.alcohol.unknown===a.count&&a.count?'—':decimal(a.alcohol.value)}<span>g</span></strong><small>${a.alcohol.unknown?'未確認 '+a.alcohol.unknown+'本を除く':'容量 × 度数 × 0.8'}</small></div>`;
     const recent=B.recentProducts(state);
-    $('recentProducts').innerHTML=recent.length?recent.map(p=>`<button type="button" class="recentProduct ${p.id===selectedId?'selected':''}" data-pick="${esc(p.id)}" aria-pressed="${p.id===selectedId}">${nameHTML(p.productName)}<span>${p.volumeMl}mL · ${p.alcoholPercent}%</span></button>`).join(''):'<p class="hint" style="grid-column:1/-1">飲んだお酒から、最近の3銘柄が並びます。</p>';
+    $('recentProducts').hidden=recent.length<2;
+    $('recentProducts').innerHTML=recent.map(p=>`<button type="button" class="quickPick ${p.id===selectedId?'selected':''}" data-pick="${esc(p.id)}" aria-pressed="${p.id===selectedId}"><span>${esc(p.productName)}</span></button>`).join('');
     const latest=active||[...state.sessions].filter(s=>state.drinks.some(d=>d.sessionId===s.id&&B.recordDay(d)===day)).sort((a,b)=>b.startedAt.localeCompare(a.startedAt))[0];
     $('sessionSummary').hidden=!latest;
     $('sessionSummary').innerHTML=latest?sessionHTML(latest):'';
@@ -284,8 +286,11 @@
     const byDay=new Map();
     for(const d of state.drinks){const key=B.recordDay(d);if(!byDay.has(key))byDay.set(key,[]);byDay.get(key).push(d);}
     const days=[...new Set([...Object.keys(state.countOnlyRecords),...byDay.keys()])].sort().reverse();
-    const moreDays=days.length>historyLimit?`<button class="wide subtle" data-more="history">さらに${Math.min(HISTORY_PAGE,days.length-historyLimit)}日分を表示（残り${days.length-historyLimit}日）</button>`:'';
-    $('history').innerHTML=days.length?days.slice(0,historyLimit).map(day=>{const a=B.aggregate(state,k=>k===day);return `<div class="historyDay"><div class="row"><h3>${esc(dayLabel(day))} · ${a.count}本</h3>${usesCountOnly()?`<button class="textButton" data-count="${day}">本数を修正</button>`:''}</div>${a.unknownDetails?'<p class="hint">本数のみ '+a.unknownDetails+'本。商品・アルコール量は未確認です。</p>':''}<div class="timeline">${timeline(byDay.get(day)||[])}</div></div>`;}).join('')+moreDays:'<p class="empty">記録したお酒は、ここに並びます。</p>';
+    const dayHTML=day=>{const a=B.aggregate(state,k=>k===day);return `<div class="historyDay"><div class="row"><h3>${esc(dayLabel(day))} · ${a.count}本</h3>${usesCountOnly()?`<button class="textButton" data-count="${day}">本数を修正</button>`:''}</div>${a.unknownDetails?'<p class="hint">本数のみ '+a.unknownDetails+'本。商品・アルコール量は未確認です。</p>':''}<div class="timeline">${timeline(byDay.get(day)||[])}</div></div>`;};
+    const months=new Map();
+    for(const day of days.slice(RECENT_DAYS)){const key=day.slice(0,7);if(!months.has(key))months.set(key,[]);months.get(key).push(day);}
+    const older=[...months].map(([key,list])=>{const open=openMonths.has(key),label=key.slice(0,4)+'年'+Number(key.slice(5))+'月'+(days.slice(0,RECENT_DAYS).some(d=>d.startsWith(key))?'のそれより前':'');return `<button type="button" class="monthToggle" data-month="${key}" aria-expanded="${open}"><span>${esc(label)}</span><span>${B.aggregate(state,k=>list.includes(k)).count}本 ${open?'▲':'▼'}</span></button>`+(open?list.map(dayHTML).join(''):'');}).join('');
+    $('history').innerHTML=days.length?days.slice(0,RECENT_DAYS).map(dayHTML).join('')+older:'<p class="empty">記録したお酒は、ここに並びます。</p>';
     const moreSessions=state.sessions.length>sessionLimit?`<button class="wide subtle" data-more="sessions">さらに表示（残り${state.sessions.length-sessionLimit}件）</button>`:'';
     $('sessionHistory').innerHTML=state.sessions.length?[...state.sessions].sort((a,b)=>b.startedAt.localeCompare(a.startedAt)).slice(0,sessionLimit).map(s=>`<details class="sessionItem"><summary>${esc(stamp(s.startedAt,true))}から · ${B.sessionSummary(state,s.id).count}本 · ${s.finishedAt?'終了':'終了未記録'}</summary>${sessionHTML(s)}<p class="hint">${s.finishedAt?'飲酒終了 '+esc(stamp(s.finishedAt,true)):'終了日時はまだ保存されていません。'}</p><button data-session="${esc(s.id)}">開始・終了日時を修正</button> <button type="button" class="danger write" data-session-delete="${esc(s.id)}">この飲酒をまるごと削除</button></details>`).join('')+moreSessions:'<p class="hint">旧記録は日別履歴に保持しています。セッションは推測で作りません。</p>';
     $('countDay').max=B.currentDay(state);
@@ -389,7 +394,7 @@
   }
   function renderSettings(){
     const products=availableProducts(),archived=state.products.filter(p=>p.archived);
-    $('productList').innerHTML=products.length?products.map(p=>`<div class="productRow"><div><strong>${nameHTML(p.productName)}</strong><small>${p.volumeMl}mL / ${p.alcoholPercent}%<br>参考単価 ${p.referencePriceYen===null?'未入力':money(p.referencePriceYen)}</small></div><div class="productActions"><button data-product-edit="${esc(p.id)}" class="write">編集</button><button data-product-delete="${esc(p.id)}" class="write danger" aria-label="${esc(productLabel(p))}を一覧から削除">削除</button></div></div>`).join(''):'<p class="hint">選べる銘柄はありません。新しく登録するか、削除した銘柄を元に戻せます。</p>';
+    $('productList').innerHTML=products.length?products.map(p=>`<div class="productRow"><div><strong>${nameHTML(p.productName)}</strong><small>${p.volumeMl}mL / ${p.alcoholPercent}%<br>いつもの値段 ${p.referencePriceYen===null?'未入力':money(p.referencePriceYen)}</small></div><div class="productActions"><button data-product-edit="${esc(p.id)}" class="write">編集</button><button data-product-delete="${esc(p.id)}" class="write danger" aria-label="${esc(productLabel(p))}を一覧から削除">削除</button></div></div>`).join(''):'<p class="hint">選べる銘柄はありません。新しく登録するか、削除した銘柄を元に戻せます。</p>';
     $('archivedProducts').hidden=!archived.length;
     $('archivedProductsTitle').textContent='削除した銘柄（'+archived.length+'件）';
     $('archivedProductList').innerHTML=archived.map(p=>`<div class="productRow"><div><strong>${nameHTML(p.productName)}</strong><small>${p.volumeMl}mL / ${p.alcoholPercent}%</small></div><button data-product-restore="${esc(p.id)}" class="write">元に戻す</button></div>`).join('');
@@ -414,7 +419,7 @@
     ensureWrite();duplicatePair=B.duplicateProductCandidates(state)[index];
     if(!duplicatePair)throw Error('候補が変わりました。もう一度確認してください');
     $('duplicateError').hidden=true;
-    $('duplicateChoices').innerHTML=duplicatePair.products.map(p=>`<label class="duplicateChoice"><input type="radio" name="duplicateKeep" value="${esc(p.id)}" ${p.id===duplicatePair.preferredId?'checked':''}><span><b>こちらを残す：${nameHTML(p.productName)}</b><small>${p.volumeMl}mL / ${p.alcoholPercent}%<br>メーカー ${esc(p.manufacturer||'未入力')}<br>JAN ${esc(p.janCode||'未入力')}<br>商品版 ${esc(p.revision||'未入力')}<br>カロリー ${p.caloriesKcal===null?'未入力':decimal(p.caloriesKcal)+'kcal'} / 参考単価 ${p.referencePriceYen===null?'未入力':money(p.referencePriceYen)}</small></span></label>`).join('');
+    $('duplicateChoices').innerHTML=duplicatePair.products.map(p=>`<label class="duplicateChoice"><input type="radio" name="duplicateKeep" value="${esc(p.id)}" ${p.id===duplicatePair.preferredId?'checked':''}><span><b>こちらを残す：${nameHTML(p.productName)}</b><small>${p.volumeMl}mL / ${p.alcoholPercent}%<br>メーカー ${esc(p.manufacturer||'未入力')}<br>JAN ${esc(p.janCode||'未入力')}<br>商品版 ${esc(p.revision||'未入力')}<br>カロリー ${p.caloriesKcal===null?'未入力':decimal(p.caloriesKcal)+'kcal'} / いつもの値段 ${p.referencePriceYen===null?'未入力':money(p.referencePriceYen)}</small></span></label>`).join('');
     open('duplicateDialog');
   }
   function fillProduct(p={}){
@@ -489,8 +494,9 @@
   function openPast(){
     ensureWrite();$('pastProduct').innerHTML=productOptions();$('pastProduct').value=selectedId||'';
     $('pastSession').innerHTML='<option value="">セッションに含めない</option>'+[...state.sessions].sort((a,b)=>b.startedAt.localeCompare(a.startedAt)).map(s=>`<option value="${esc(s.id)}">${esc(stamp(s.startedAt,true))}から · ${s.finishedAt?'終了':'未終了'}</option>`).join('');
-    $('pastStartedAt').value=localInput(new Date(Date.now()-86400000).toISOString());$('pastPrice').value='';$('pastIncluded').checked=false;$('pastError').hidden=true;open('pastDialog');
+    $('pastStartedAt').value=localInput(new Date(Date.now()-86400000).toISOString());fillPastPrice();$('pastIncluded').checked=false;$('pastError').hidden=true;open('pastDialog');
   }
+  function fillPastPrice(){const p=state.products.find(x=>x.id===$('pastProduct').value);$('pastPrice').value=p&&p.referencePriceYen!==null&&p.referencePriceYen<=9999?p.referencePriceYen:'';}
   function quick(start){
     if(Date.now()<busyUntil)return;
     ensureWrite();if(!selectedId){$('chooseProduct').click();return;} // picker, or the scanner when nothing is registered
@@ -525,7 +531,7 @@
       if(button.dataset.session)openSession(button.dataset.session);
       if(button.dataset.drinkDelete)deleteDrink(button.dataset.drinkDelete);
       if(button.dataset.sessionDelete)deleteSession(button.dataset.sessionDelete);
-      if(button.dataset.more==='history'){historyLimit+=HISTORY_PAGE;renderHistory();}
+      if(button.dataset.month){if(!openMonths.delete(button.dataset.month))openMonths.add(button.dataset.month);renderHistory();}
       if(button.dataset.more==='sessions'){sessionLimit+=SESSION_PAGE;renderHistory();}
       if(button.dataset.day){selectedDay=button.dataset.day;renderCalendar();}
       if(button.dataset.trend)pickTrend(button.dataset.trend);
@@ -592,7 +598,7 @@
   $('clearPrices').onclick=()=>guard(()=>{
     ensureWrite();
     if(!state.drinks.some(d=>d.purchasePriceYen!==null)&&!state.products.some(p=>p.referencePriceYen!==null))throw Error('消す値段がありません。');
-    if(!confirm('登録した値段（各記録の購入価格と、銘柄の参考単価）をすべて消しますか？本数や日時の記録は残ります。'))return;
+    if(!confirm('登録した値段（各記録の購入価格と、銘柄のいつもの値段）をすべて消しますか？本数や日時の記録は残ります。'))return;
     commit(B.clearPrices(state),'値段をすべて消しました。','値段をすべて消しました');
   });
   $('bulkPriceValue').oninput=renderBulkSelection;
@@ -605,6 +611,7 @@
     const ids=[...bulkSelected];commit(B.setDrinkPrices(state,ids,price),ids.length+'本の実際の購入価格を入力しました。ほかの記録は変更していません。','選んだ記録の価格を入力しました');close('bulkPriceDialog');
   },'bulkPriceError');};
   $('pastDrink').onclick=()=>guard(openPast);
+  $('pastProduct').onchange=fillPastPrice;
   $('pastForm').onsubmit=event=>{event.preventDefault();guard(()=>{
     const p=state.products.find(p=>p.id===$('pastProduct').value);if(!p)throw Error('先にホームか設定から商品を登録してください');
     const startedAt=localIso($('pastStartedAt').value);future(startedAt);

@@ -262,7 +262,7 @@
     // continue to identify the original size/ABV, as do drink snapshots.
     const existing=original&&fingerprint(original)===fingerprint(p)?original:next.products.find(x=>!x.archived&&fingerprint(x)===fingerprint(p))||next.products.find(x=>fingerprint(x)===fingerprint(p));
     const referencePriceYen=number(input.referencePriceYen,'参考単価',0,1e9,true);
-    if(existing)Object.assign(existing,p,{referencePriceYen,archived:false});
+    if(existing)Object.assign(existing,p,{referencePriceYen:referencePriceYen??(original?null:existing.referencePriceYen),archived:false});
     else next.products.push({id:id(),...p,referencePriceYen,archived:false});
     return canonical(next);
   }
@@ -309,13 +309,21 @@
     }
     return recent.slice(0,limit);
   }
+  // The registered price goes onto new records. Anything over 4 digits is a
+  // leftover from before the input limit, so it is not repeated.
+  const usualPrice=p=>p.referencePriceYen!==null&&p.referencePriceYen<=9999?p.referencePriceYen:null;
+  // The first price typed for a drink becomes its usual price.
+  function learnPrice(state,pid,price){
+    const p=state.products.find(x=>x.id===pid);
+    if(p&&p.referencePriceYen===null&&price>0&&price<=9999)p.referencePriceYen=price;
+  }
   function addFromProduct(state,pid,when,options={}){
     if(options.id&&state.drinks.some(d=>d.id===options.id))return canonical(state);
     const p=state.products.find(x=>x.id===pid);if(!p)fail('先に銘柄を選んでください');
     if(p.archived)fail('この銘柄は一覧から削除されています。設定から元に戻すか、別の銘柄を選んでください');
     if(options.start&&activeSession(state))fail('今回の飲酒はすでに始まっています');
     if(!options.start&&!activeSession(state))fail('先に飲酒スタートを押してください');
-    return add(state,{...p,startedAt:when,purchasePriceYen:null,sessionMode:'current'}, {...options,productId:pid,allowDuplicate:true});
+    return add(state,{...p,startedAt:when,purchasePriceYen:usualPrice(p),sessionMode:'current'}, {...options,productId:pid,allowDuplicate:true});
   }
   function editSession(state,sid,input){
     const next=canonical(state),s=next.sessions.find(x=>x.id===sid);if(!s)fail('セッションが見つかりません');
@@ -348,6 +356,7 @@
       if(s.startedAt===oldStart||Date.parse(earliest)<Date.parse(s.startedAt))s.startedAt=earliest;
       s.updatedAt=new Date().toISOString();
     }
+    if(input.purchasePriceYen!==undefined)learnPrice(next,d.productId,d.purchasePriceYen);
     d.updatedAt=new Date().toISOString();return canonical(next);
   }
   function setDrinkPrices(state,ids,price){
@@ -357,7 +366,7 @@
     if(records.some(d=>!d))fail('記録が変わりました。対象を選び直してください');
     if(records.some(d=>d.purchasePriceYen!==null))fail('価格が入力済みの記録が含まれています。履歴から個別に編集してください');
     const updatedAt=new Date().toISOString();
-    for(const d of records){d.purchasePriceYen=price;d.updatedAt=updatedAt;}
+    for(const d of records){d.purchasePriceYen=price;d.updatedAt=updatedAt;learnPrice(next,d.productId,price);}
     return canonical(next);
   }
   function addPast(state,input,sid=null){
@@ -366,6 +375,7 @@
       const s=next.sessions.find(x=>x.id===sid);if(!s)fail('セッションが見つかりません');
       const d=next.drinks.at(-1);d.sessionId=sid;d.finishedAt=s.finishedAt;
     }
+    learnPrice(next,next.drinks.at(-1).productId,next.drinks.at(-1).purchasePriceYen);
     return canonical(next);
   }
   function finish(state,when,sid=null) {
