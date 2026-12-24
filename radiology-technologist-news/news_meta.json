@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-24T02:11+09:00",
-  "added": 6,
+  "checked_at": "2026-12-24T08:55+09:00",
+  "added": 4,
   "total": 200,
   "sources": {
     "医療機能評価機構": {
@@ -59,7 +59,7 @@
     "愛媛県診療放射線技師会": {
       "listed": 0,
       "picked": 0,
-      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1798045849\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1798045849\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
+      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1798070068\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1798070068\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
       "last_ok": "2026-11-28",
       "failing_since": "2026-11-28",
       "failing_days": 27,
@@ -175,8 +175,8 @@
       "feed_entries": 13,
       "rss_items": 13,
       "contents_items": 1,
-      "listed": 14,
-      "added": 1,
+      "listed": 13,
+      "added": 0,
       "last_ok": "2026-12-24"
     },
     "日本消化器がん検診学会雑誌": {
@@ -204,8 +204,8 @@
       "last_ok": "2026-12-24"
     },
     "医学物理": {
-      "feed_entries": 12,
-      "rss_items": 11,
+      "feed_entries": 0,
+      "rss_items": 0,
       "contents_items": 11,
       "listed": 11,
       "added": 0,
@@ -252,8 +252,8 @@
       "last_ok": "2026-12-24"
     },
     "要約": {
-      "tried": 3,
-      "filled": 2,
+      "tried": 1,
+      "filled": 1,
       "remaining": 0
     },
     "香川県技師会の予定表": {
@@ -301,8 +301,8 @@
       "items": 0
     },
     "不調の通知": {
-      "result": "not-configured",
-      "items": 1
+      "result": "no-items",
+      "items": 0
     }
   }
 }

@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-24",
+    "category": "放射線治療",
+    "importance": "低",
+    "headline": "日立、放射線治療の予後予測ＡＩ開発 - 化学工業日報 電子版",
+    "summary": "日立製作所は、日立ハイテク、藤田医科大学と共同で、がん患者の放射線治療後の経過を予測する人工知能（ＡＩ）技術…",
+    "why": "",
+    "source": "化学工業日報 電子版",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SdlFaVW5FVFlCWjVpZTd4ZUZSelZick9INWg5d3pVNm90UHd6NmFkd0R1eWtpSWtFamNLY0wxUU9DLXFvWFBBekR5M1ZtUWpWRTFz?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-24"
+  },
+  {
     "date": "2026-12-23",
     "category": "教育",
     "importance": "中",
@@ -2384,18 +2396,6 @@
     "why": "",
     "source": "高知県診療放射線技師会",
     "url": "http://www.kochi-art.org/ehimegenshiryoku20261101.pdf",
-    "track": "official",
-    "summary_tried": "2026-12-01"
-  },
-  {
-    "date": "2026-10-26",
-    "category": "血管撮影",
-    "importance": "中",
-    "headline": "「高知県血管造影技術向上お勉強会（KATSUO会）」開催のお知らせ",
-    "summary": "",
-    "why": "",
-    "source": "高知県診療放射線技師会",
-    "url": "http://www.kochi-art.org/KATSUO20261205.pdf",
     "track": "official",
     "summary_tried": "2026-12-01"
   }
