@@ -1,5 +1,76 @@
 [
   {
+    "date": "2026-12-25",
+    "category": "安全管理",
+    "importance": "高",
+    "headline": "医療機器の回収(クラスII)：Elekta Unity MR リニアックシステム(線形加速器システム)",
+    "summary": "エレクタ株式会社",
+    "why": "自施設に該当する機器・薬剤がないか確認しておきましょう。",
+    "source": "PMDA",
+    "url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13103",
+    "track": "official"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "安全管理",
+    "importance": "中",
+    "headline": "令和8年度(春)「放射線安全管理研修会」のお知らせ",
+    "summary": "会員各位令和８年度（春期）放射線安全管理研修会についてご案内が届きましたのでお知らせいたします。詳細は以下をご参照ください。",
+    "why": "",
+    "source": "日本核医学技術学会",
+    "url": "https://jsnmt.org/news/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e5%ba%a6%e6%98%a5%e3%80%8c%e6%94%be%e5%b0%84%e7%b7%9a%e5%ae%89%e5%85%a8%e7%ae%a1%e7%90%86%e7%a0%94%e4%bf%ae%e4%bc%9a%e3%80%8d%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89/",
+    "track": "official",
+    "summary_tried": "2026-12-26"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "超音波",
+    "importance": "中",
+    "headline": "事務局・ヘルプデスク年末年始のご案内",
+    "summary": "学会事務局・ヘルプデスクは2026年12月26日（土）～2027年1月3日（日）までお休みさせていただきます。新年は1月4日（月）より始業とさせて頂きますので何卒宜しくお願い申し上げます。",
+    "why": "",
+    "source": "日本超音波検査学会",
+    "url": "https://www.jss.org/news/society/n261225-2/",
+    "track": "general",
+    "summary_tried": "2026-12-26"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "超音波",
+    "importance": "中",
+    "headline": "Sonolearning 2026を公開しました．",
+    "summary": "「Sonolearning 2026を公開しました．」の詳細はリンク先をご覧ください。",
+    "why": "",
+    "source": "日本超音波検査学会",
+    "url": "https://www.jss.org/news/elearning/n261225/",
+    "track": "general",
+    "summary_tried": "2026-12-26"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "MRI",
+    "importance": "中",
+    "headline": "第11回佐賀MRI研究会 開催案内 2027.2.19(金)",
+    "summary": "初学者・中級者必見！第11回佐賀MRI研究会2027年2月19日(金) 18:30〜20:30ハイブリッド開催(佐賀大学医学部附属病院 ＋ ZOOM)テーマは『DWI』東京大学病院の鈴木雄一先生をお招きし、...",
+    "why": "",
+    "source": "MRIfan.net",
+    "url": "https://mrifan.net/blog/23403",
+    "track": "official",
+    "summary_tried": "2026-12-26"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "マンモグラフィ",
+    "importance": "低",
+    "headline": "「広島県呉市で、乳房を圧迫しないMRI乳がん検診がスタート」 - Infoseek",
+    "summary": "～マッターホルンリハビリテーション病院が提供開始[画像1:https://prcdn.freetls.fastly…",
+    "why": "",
+    "source": "Infoseek",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LRTBlVm1SWHh5VUtXWWdiVC1FMFoyWUY5ZVdKOWlFSy0teVBQZF8wMlR0RXdOT2VPUWl6YjZvMkl0cG85WDlIaVlRMEZFWjBuTkt4ejZnRkFWT0Jxd1BPZzNVNGdqazc4VGdfa19GMXI2QQ?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-26"
+  },
+  {
     "date": "2026-12-23",
     "category": "マンモグラフィ",
     "importance": "中",
@@ -2325,77 +2396,5 @@
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmNmTXllamM2UWtuTFl1MVNmdWVrNFFjaUoxWmt0VElPc1NPbHU3Y0FsOEstczZqUEVxOFpVVjVJTUxfTm9CWmotX3NleHlpUU9nRm9pOFBKaTVsZFZJUGI3V3R0Zi1BUnh1VExMTnZ6WGZzVWttblkxaURGbkdVN1NlaWRjdzRW?oc=5",
     "track": "general",
     "summary_tried": "2026-12-03"
-  },
-  {
-    "date": "2026-12-02",
-    "category": "学術",
-    "importance": "中",
-    "headline": "参加者の皆様へ – 第55回日本放射線技術学会秋季学術大会 - 公益社団法人 日本放射線技術学会",
-    "summary": "",
-    "why": "",
-    "source": "日本放射線技術学会",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TQWtqR0ZNeDVzQ0NGbzV3RWVHbkFvWUVkeEd2TjNNaHBzRDJmYXZhVlV3LXp4QVVnUHNnSG1qUVJWTHQ5WXh4cDBqV20yYmttREx4bnlJaUY1eWtaX3J1bg?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-03"
-  },
-  {
-    "date": "2026-12-01",
-    "category": "マンモグラフィ",
-    "importance": "低",
-    "headline": "人気の減量薬が乳がん検診に及ぼす「意外な影響」とは | ニューズウィーク日本版 オフィシャルサイト - ニューズウィーク日本版",
-    "summary": "オゼンピックやウゴービなどのGLP-1受容体作動薬を使って減量した女性は、乳房に変化が生じ、マンモグラフィー（乳房X線検査）で乳がんを発見しにくくなる可能性があることが、新たな研究で示された。 107…",
-    "why": "",
-    "source": "ニューズウィーク日本版",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qUnVEdWZUR2VSSWJYNEprUVRZdTE2eUVwdnpVVmUyaTVCaHA1OXFqVFNsN0tWNklmOHBMZWNDbzBwZDJGXzhLRG1CNkxxNmU3ZWRDek03YXFnaHdHLUtHTjdHeEdkdzQ?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-03"
-  },
-  {
-    "date": "2026-11-04",
-    "category": "教育",
-    "importance": "中",
-    "headline": "「令和８年度第３回消化管部会」開催のお知らせ",
-    "summary": "",
-    "why": "",
-    "source": "香川県診療放射線技師会",
-    "url": "https://kagawart.jp/article/data.php?nid=510",
-    "track": "official",
-    "summary_tried": "2026-12-03"
-  },
-  {
-    "date": "2026-12-02",
-    "category": "核医学",
-    "importance": "中",
-    "headline": "「アミロイドPET撮像施設認証（Ⅰ）」の運用および手順書公開について",
-    "summary": "アミロイドPET検査は、2023年末に保険適用が認められ、猶予期間を経て2024年6月からPET撮像施設認証の取得が保険診療実施のための施設要件となりました。",
-    "why": "",
-    "source": "日本核医学会",
-    "url": "https://jsnm.org/archives/10475/",
-    "track": "official",
-    "summary_tried": "2026-12-02"
-  },
-  {
-    "date": "2026-12-02",
-    "category": "その他",
-    "importance": "中",
-    "headline": "電離放射線障害防止に関する参考資料",
-    "summary": "電離放射線障害防止に関する参考資料について紹介しています。",
-    "why": "",
-    "source": "厚生労働省",
-    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/anzen/0000186714_00001.html",
-    "track": "general",
-    "summary_tried": "2026-12-02"
-  },
-  {
-    "date": "2026-12-02",
-    "category": "MRI",
-    "importance": "中",
-    "headline": "第30回MR実践・先端講座",
-    "summary": "",
-    "why": "",
-    "source": "日本磁気共鳴医学会",
-    "url": "https://www.jsmrm.jp/modules/news/index.php?content_id=759",
-    "track": "general",
-    "summary_tried": "2026-12-02"
   }
 ]
