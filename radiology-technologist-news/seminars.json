@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25T04:30+09:00",
+ "checked_at": "2026-12-25T14:17+09:00",
  "items": [
   {
    "title": "告示研修（基礎研修）",
@@ -44,6 +44,19 @@
    "apply_start": "2026-11-02",
    "apply_end": "2026-12-14",
    "place": "東京都"
+  },
+  {
+   "title": "第116回ＭＲ研究会開催のお知らせ",
+   "url": "https://plaza.umin.ac.jp/~JMRTS/dl/MRkenkyuukai124kai.pdf",
+   "kind": "JMRTS",
+   "status": "",
+   "event_start": "2027-01-16",
+   "event_end": "2027-01-16",
+   "apply_start": "",
+   "apply_end": "",
+   "place": "",
+   "category": "MRI",
+   "source": "日本磁気共鳴専門技術者認定機構"
   },
   {
    "title": "第21回東京ＭＲＩ動態機能研究会開催のお知らせ",
@@ -240,6 +253,19 @@
    "source": "日本磁気共鳴専門技術者認定機構"
   },
   {
+   "title": "第58回千葉MRIセミナー研究会開催のお知らせ",
+   "url": "https://plaza.umin.ac.jp/~JMRTS/dl/chibaMR58kai.pdf",
+   "kind": "JMRTS",
+   "status": "",
+   "event_start": "2027-02-20",
+   "event_end": "2027-02-20",
+   "apply_start": "",
+   "apply_end": "",
+   "place": "千葉",
+   "category": "MRI",
+   "source": "日本磁気共鳴専門技術者認定機構"
+  },
+  {
    "title": "2026年度 放射線被ばく相談員ナイトセミナー",
    "url": "https://www.jart.jp/seminar/2026年度-放射線被ばく相談員ナイトセミナー",
    "kind": "生涯教育 放射線被ばく相談員",
@@ -260,6 +286,19 @@
    "apply_start": "",
    "apply_end": "",
    "place": "",
+   "category": "MRI",
+   "source": "日本磁気共鳴専門技術者認定機構"
+  },
+  {
+   "title": "第123回長野県MR研究会開催のお知らせ",
+   "url": "https://plaza.umin.ac.jp/~JMRTS/dl/naganoMR123kai.pdf",
+   "kind": "JMRTS",
+   "status": "",
+   "event_start": "2027-03-13",
+   "event_end": "2027-03-13",
+   "apply_start": "",
+   "apply_end": "",
+   "place": "長野",
    "category": "MRI",
    "source": "日本磁気共鳴専門技術者認定機構"
   },

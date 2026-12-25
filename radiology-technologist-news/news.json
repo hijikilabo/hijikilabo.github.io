@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-23",
+    "category": "マンモグラフィ",
+    "importance": "中",
+    "headline": "乳房構成に関するQ&Aを改訂しました",
+    "summary": "※本Q＆Aは、現時点で得られている科学的知見に基づいて作成しています。今後、新たなエビデンスの蓄積等を踏まえ、より正確かつ十分な情報提供となるよう、必要に応じて見直しを行います。",
+    "why": "自施設の手順やプロトコルと違いがないか照らし合わせておきましょう。",
+    "source": "日本乳癌検診学会",
+    "url": "https://www.jabcs.jp/pages/breast-density-faq.html#d20261223",
+    "track": "general",
+    "summary_tried": "2026-12-25"
+  },
+  {
+    "date": "2026-12-22",
+    "category": "マンモグラフィ",
+    "importance": "中",
+    "headline": "登録認証施設を更新しました。",
+    "summary": "登録認証施設とは、当学会全国集計事業に積極的に協力いただき、 精度管理向上に努めている施設です。",
+    "why": "",
+    "source": "日本乳癌検診学会",
+    "url": "https://www.jabcs.jp/pages/enq.html#d20261222",
+    "track": "general",
+    "summary_tried": "2026-12-25"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "検診",
+    "importance": "中",
+    "headline": "学会誌VOL.33 NO.3 2026掲載",
+    "summary": "",
+    "why": "",
+    "source": "日本CT検診学会",
+    "url": "https://www.jscts.org/index.php?page=member_magazine#d20261225",
+    "track": "official",
+    "summary_tried": "2026-12-25"
+  },
+  {
     "date": "2026-12-25",
     "category": "教育",
     "importance": "中",
@@ -2359,42 +2395,6 @@
     "why": "",
     "source": "日本磁気共鳴医学会",
     "url": "https://www.jsmrm.jp/modules/news/index.php?content_id=759",
-    "track": "general",
-    "summary_tried": "2026-12-02"
-  },
-  {
-    "date": "2026-12-02",
-    "category": "CT",
-    "importance": "低",
-    "headline": "Neusoft Medical Systems、RSNA 2026でフルマトリックス・フォトンカウンティングCT製品群とAI駆動型イノベーションを展示 - ZDNET Japan",
-    "summary": "",
-    "why": "",
-    "source": "ZDNET Japan",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtek5xVTNFLTRfZTJLYlVlS1BZMXlmNC0tVnduV09XMEF0eTBRbDc0WTZtZHFWUVNFek5NclJuenBIc2pvOEJ1cDlXRE03VlhMeTJj?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-02"
-  },
-  {
-    "date": "2026-12-01",
-    "category": "CT",
-    "importance": "低",
-    "headline": "Qure.ai、肺および冠動脈カルシウムのCT解析でFDAの認可を取得 - Securities.io",
-    "summary": "Qure.aiは2026年11月29日の発表で、米国食品医薬品局（FDA）がqCT LungとqCT CACに510(k)認可を付与したと発表した。",
-    "why": "",
-    "source": "Securities.io",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLVpGakZHUTVVVThaaklhVnYyLWwxM2loMFJFampJbVhsb0l0Ty1Vd2JpT1cwTjlqT3p3SW9WYm0tdFg4TzlBanJTZEdSaWVENmMxdE02VXJNakhKcGFsdWVYdGpCT1owWTJzRmQ5RjU4UFQxMFlDekdFcVZZQ0JMQ1UzSWVrX3dSMHZyb0stYXBMTHlEbzZRUUVzYjB5cUdQ?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-02"
-  },
-  {
-    "date": "2026-11-30",
-    "category": "AI",
-    "importance": "低",
-    "headline": "Rad AI、米国の放射線画像診断レポート市場の20％をカバーする見通し、新たなAIパートナーを追加 - Unite.AI",
-    "summary": "Rad AIは2026年11月30日に発表し、同社のレポート作成ソフトウェアが米国の放射線画像診断市場の20％をカバーする見通しで、年間8,000万件を超える検査に対応するとした。この見通しとあわせて、新たな画像診断AIとの提携や、画像診断システムとの連携拡大も発表した。",
-    "why": "",
-    "source": "Unite.AI",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYlZfOWtaamRwYjZENjJta1VvaHNrc3NaVkVTY2ZQWGJnZ0Z6U3BqTWRDX3FZRUlhN2dHVDVfeXU2b0wwczJoTFRuSWd4S0xtMHdnRHU5cUFteXkzdXRQYnBlbUxqblZNSzdjOGNnelkzR3E3SU8wd0dVdjRRZ1BWaXpNQU5WZ0lzOERyM1pKUEtpd2s?oc=5",
     "track": "general",
     "summary_tried": "2026-12-02"
   }
