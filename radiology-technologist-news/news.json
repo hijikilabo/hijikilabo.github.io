@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-27",
+    "category": "AI",
+    "importance": "低",
+    "headline": "生成AIで画像診断報告書の作成を支援 - Infoseek",
+    "summary": "[表1:https://prtimes.jp/data/corp/126973/table/22_1_10b1cc…",
+    "why": "",
+    "source": "Infoseek",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oejlkLWcyLTdMMGR6T2RYR3g4SkhVbk42NVE3RWkxZG9DY3JtbGtlMHVJRU1uX2dDMFNGMW9NS1FqYnFJSVNTRVFYWWxkVmZyempDS3IwZ1pEdzF4RjExVXVXRHU4b1ZqTkNYbzlkMzVxUQ?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-28"
+  },
+  {
+    "date": "2026-12-27",
     "category": "その他",
     "importance": "低",
     "headline": "ViewSend ICTの読影文案生成を牛久愛和総合病院で実証 - とれまがニュース",
@@ -2380,18 +2392,6 @@
     "source": "日本医学放射線学会",
     "url": "https://www.radiology.jp/member_info/relation/20261204_02.html",
     "track": "general",
-    "summary_tried": "2026-12-04"
-  },
-  {
-    "date": "2026-12-04",
-    "category": "制度",
-    "importance": "高",
-    "headline": "【文部科学省、厚生労働省、経済産業省】（周知依頼）人を対象とする生命科学・医学系研究に関する倫理指針」の一部改正",
-    "summary": "令和8年8月27日に告示された「人を対象とする生命科学・医学系研究に関する倫理指針の一部を改正する件」（令和8年文部科学省・厚生労働省・経済産業省告示第1号）に伴い、令和8年11月30日付で「人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」が一部改訂されたことについ…",
-    "why": "推奨内容の変更点を確認し、普段の撮影条件やプロトコルと照らし合わせておきましょう。",
-    "source": "日本医学放射線学会",
-    "url": "https://www.radiology.jp/member_info/relation/20261204_01.html",
-    "track": "official",
     "summary_tried": "2026-12-04"
   }
 ]
