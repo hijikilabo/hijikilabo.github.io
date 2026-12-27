@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-25",
+    "category": "学術",
+    "importance": "中",
+    "headline": "非常勤職員（技術参与）の募集（技術基盤グループ放射線・廃棄物研究部門） - 原子力規制委員会",
+    "summary": "職員の一員として、技術的・専門的な知識と経験を踏まえた業務を行っていただくとともに、他の職員が行う業務に対し、助言や知識の共有を行っていただきます。 今回の募集では以下の技術分野に対する専門家を求めています。",
+    "why": "",
+    "source": "原子力規制委員会",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yUGc4c1IyaS01dGxIQU1Mc2pScFQ3OHdJWGdmVm9hc0ZLdVNjbHBWdS14QUptMUYwYkNSMEdIWG5WLXFFRDFGQXljV0hkNGVRcko2bmFreXhJUEdiZExrcUwxYkV3NzkwaGFhSjVCWQ?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-27"
+  },
+  {
     "date": "2026-12-26",
     "category": "その他",
     "importance": "低",
@@ -2379,18 +2391,6 @@
     "why": "",
     "source": "高知県診療放射線技師会",
     "url": "http://www.kochi-art.org/seinan20261212.pdf",
-    "track": "official",
-    "summary_tried": "2026-12-04"
-  },
-  {
-    "date": "2026-10-16",
-    "category": "CT",
-    "importance": "中",
-    "headline": "2027年度認定技師更新手続きおよび登録情報変更のお願い以下に対象となる認定技師の皆様へお知らせいたします。・認定技師番号：No.00796-01280、No.03265-0390",
-    "summary": "",
-    "why": "",
-    "source": "日本X線CT専門技師認定機構",
-    "url": "https://ct-ninteikikou.jp/form/other/changeinfo#d20261016",
     "track": "official",
     "summary_tried": "2026-12-04"
   }
