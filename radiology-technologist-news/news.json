@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-12-27",
+    "category": "その他",
+    "importance": "低",
+    "headline": "ViewSend ICTの読影文案生成を牛久愛和総合病院で実証 - とれまがニュース",
+    "summary": "実証の対象は、読影後に専門医が所見を文章にまとめる工程である。ViewSend ICTのツールは、医師が入力した語句や短文から文案を生成し、左右や数値の食い違いを見直すための修正候補も示す。",
+    "why": "",
+    "source": "とれまがニュース",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53RUhUSHJPMmZLSFh1UDA1RFEyVU82TEFBZTZDQUtIMC1XeHNaWHYxMkhqNDI2TXZ2dEx3VXIyaHJfR1o4QWpmOXFPMFVkZlE5M09MTUQ5S2RkLW1tU3NB?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-27"
+  },
+  {
+    "date": "2026-12-27",
+    "category": "AI",
+    "importance": "低",
+    "headline": "生成AIで画像診断報告書の作成を支援 | ViewSend ICT株式会社のプレスリリース - PR TIMES",
+    "summary": "ViewSend ICT株式会社のプレスリリース（2026年12月27日 07時00分）生成AIで画像診断報告書の作成を支援…",
+    "why": "",
+    "source": "PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jS0h4aGNuc3NxeTBoVzZfTFdFQ0lBcGhJdEhfRTZRTjN1R2JMZ1huS3Q5R09oTWpfaFNOa1BDOVkwaUFRMWxXcmpzclRVUnJtc2NmaEh6dktvekI2NzN0c2pXNnRibWVsdjY0?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-27"
+  },
+  {
+    "date": "2026-12-26",
+    "category": "放射線治療",
+    "importance": "低",
+    "headline": "社説：がんの放射線治療 高齢者への理解促進を - 秋田魁新報電子版",
+    "summary": "高齢がん患者が増える中、放射線治療の重みは増していくと予想されている。メスを使わない「切らない治療」は体への負担が少なく、高齢患者にとって有力な選択肢の一つだ。だが、その有効性はまだ十分に浸透してい…",
+    "why": "",
+    "source": "秋田魁新報電子版",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UUkY3ODlkWkJ2eG1rN2xzQ3BlY0JYalBuNExseDRTLWZ6elZtV1oyOTVGQm04WEJxd1lDOHRIaF9pWUdvVENUUTRuek9mcDkyZTl3eEw4TXpHcUM5SlJLVzJn?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-27"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "AI",
+    "importance": "低",
+    "headline": "ViewSend ICT、牛久愛和総合病院で画像診断報告書の生成AI実証 - Dellows News",
+    "summary": "ViewSend ICT株式会社は、生成AIで画像診断報告書の作成を支援するツールを開発し、牛久愛和総合病院で2026年12月に実証実験を開始した。2026年12月時点では実患者データを使わない初期検…",
+    "why": "",
+    "source": "Dellows News",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80a0JocXZpcEFTanpNV05GX1lSSENVRmgwVjBNZG56SlB5eVhBQ2xLV3FzTzB4ZWxqSWlsalAtM2pUVkl3SnlJ?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-27"
+  },
+  {
+    "date": "2026-12-27",
+    "category": "AI",
+    "importance": "低",
+    "headline": "プレスリリース：生成AIで画像診断報告書の作成を支援（PR TIMES） - 毎日新聞",
+    "summary": "― 読影医の負担を減らし、遠隔画像診断支援の件数拡大をめざす ― 生成AIで画像診断報告書の作成を支援 牛久愛和総合病院で実証実験開始 ■ 背景：専門医は医師全体の約2%、遠隔画像診断は前年比約16％増 CTやMRIなどの画像診断を担う放射線診断専門医は全国に6,564人（202…",
+    "why": "",
+    "source": "毎日新聞",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xTWNfeG16a0dhRG5HYUdQMGJnTmZHeEcyZHBUVlVFNng3Ynpxb3ZhQ2VRN3daQ0MwckZ2MzBtb3hsLTZURlF1cE9UeFJSRTJtbGZkWE1pWGUzVWRPeUdZRmRYRHlyS09t?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-27"
+  },
+  {
     "date": "2026-12-25",
     "category": "学術",
     "importance": "中",
@@ -2331,66 +2391,6 @@
     "why": "推奨内容の変更点を確認し、普段の撮影条件やプロトコルと照らし合わせておきましょう。",
     "source": "日本医学放射線学会",
     "url": "https://www.radiology.jp/member_info/relation/20261204_01.html",
-    "track": "official",
-    "summary_tried": "2026-12-04"
-  },
-  {
-    "date": "2026-12-02",
-    "category": "教育",
-    "importance": "中",
-    "headline": "JRS-NEXT 施設紹介、医学生・研修医へのメッセージ",
-    "summary": "JRS-NEXTによる、 施設紹介と医学生・研修医へのメッセージを更新しました。",
-    "why": "",
-    "source": "日本医学放射線学会",
-    "url": "https://www.radiology.jp/next/info/20261202.html",
-    "track": "general",
-    "summary_tried": "2026-12-04"
-  },
-  {
-    "date": "2026-12-03",
-    "category": "マンモグラフィ",
-    "importance": "中",
-    "headline": "第37回学術総会運営企業の募集のお知らせ",
-    "summary": "日本乳癌学会では、第37回学術総会運営企業の募集を開始いたしました。 詳細につきましては下記掲載ページをご覧ください。",
-    "why": "",
-    "source": "日本乳癌学会",
-    "url": "https://www.jbcs.gr.jp/modules/info/index.php?content_id=322",
-    "track": "general",
-    "summary_tried": "2026-12-04"
-  },
-  {
-    "date": "2026-12-04",
-    "category": "MRI",
-    "importance": "中",
-    "headline": "★迷わない！体内インプラントのMRI適合性を素早く確認する4つのポイント",
-    "summary": "&lt;新企画&gt;「撮像のワンポイントアドバイス」★〜★★★までの難易度を設定し、MRIにおける基本的な注意点や撮像のポイントなどをまとめていくコンテンツです。",
-    "why": "",
-    "source": "MRIfan.net",
-    "url": "https://mrifan.net/blog/23194",
-    "track": "official",
-    "summary_tried": "2026-12-04"
-  },
-  {
-    "date": "2026-12-04",
-    "category": "学術",
-    "importance": "中",
-    "headline": "公益社団法人日本医学放射線学会｜【日本医学会】 第15回日本医学雑誌編集者会議（JAMJE）総会・第15回シンポジウムの収録動画並びに議事要旨の公開について - 日本医学放射線学会",
-    "summary": "",
-    "why": "",
-    "source": "日本医学放射線学会",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82ckJabVpGM2dseEdEbEdJVXdlanhHOENFem8xc2RBY0tHTGphSzVsczdyVGcwOWxMSndaMkVGby1tMzJfTnRfMm1ycmdNa1laZlpQZFlFZHJKRUpQbHExR3o0V1ZoVWdNSUhVMVFvRQ?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-04"
-  },
-  {
-    "date": "2026-11-05",
-    "category": "教育",
-    "importance": "中",
-    "headline": "西南部画像研究会他 開催のお知らせ",
-    "summary": "",
-    "why": "",
-    "source": "高知県診療放射線技師会",
-    "url": "http://www.kochi-art.org/seinan20261212.pdf",
     "track": "official",
     "summary_tried": "2026-12-04"
   }
