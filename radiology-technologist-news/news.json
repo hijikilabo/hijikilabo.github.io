@@ -1,6 +1,78 @@
 [
   {
     "date": "2026-12-28",
+    "category": "安全管理",
+    "importance": "高",
+    "headline": "【重要】日本専門医機構の個人情報漏えいについて（機構 第2報）",
+    "summary": "日本専門医機構（以下、機構）より、システム委託先へのサイバー攻撃に伴う個人情報の漏えいについて第2報が公表されました。",
+    "why": "登録しているメールアドレスに不審なメールが届いていないか注意しましょう。",
+    "source": "日本医学放射線学会",
+    "url": "https://www.radiology.jp/member_info/relation/20261228_03.html",
+    "track": "official",
+    "summary_tried": "2026-12-29"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "検診",
+    "importance": "中",
+    "headline": "香川県肺がん検診従事者講習会のご案内",
+    "summary": "香川県健康福祉部健康政策課より、「令和8年度香川県肺がん検診従事者講習会」の開催案内が届いております。 KART会員・非会員問わず参加可能ですので、ご施設の皆さまにもお声がけいただき、ぜひご参加ください。",
+    "why": "",
+    "source": "香川県診療放射線技師会",
+    "url": "https://kagawart.jp/article/data.php?nid=513",
+    "track": "official",
+    "summary_tried": "2026-12-29"
+  },
+  {
+    "date": "2026-12-05",
+    "category": "教育",
+    "importance": "中",
+    "headline": "【１／２４開催】第１６５回岡放技セミナーのご案内",
+    "summary": "２０２７年１月２４日（日） に オンライン にて開催の 第１６５回岡放技セミナー のご案内です。",
+    "why": "",
+    "source": "岡山県診療放射線技師会",
+    "url": "https://www.oart.jp/2026/12/05/%e7%ac%ac%ef%bc%91%ef%bc%96%ef%bc%95%e5%9b%9e%e5%b2%a1%e6%94%be%e6%8a%80%e3%82%bb%e3%83%9f%e3%83%8a%e3%83%bc%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85/",
+    "track": "official",
+    "summary_tried": "2026-12-29"
+  },
+  {
+    "date": "2026-12-05",
+    "category": "教育",
+    "importance": "中",
+    "headline": "【3/7】第８回チーム医療推進学会についてのご案内",
+    "summary": "２０２７年３月７日（日） に オンライン にて 第８回チーム医療推進学会 が開催されます。 演題登録期間： 2026 年 11 月 20 日（金）～12 月 25 日（金）17：00 までとなっております。 そのほかの詳細等については下記のファイルにてご覧ください。",
+    "why": "",
+    "source": "岡山県診療放射線技師会",
+    "url": "https://www.oart.jp/2026/12/05/%e3%80%903-7%e3%80%91%e7%ac%ac%ef%bc%98%e5%9b%9e%e3%83%81%e3%83%bc%e3%83%a0%e5%8c%bb%e7%99%82%e6%8e%a8%e9%80%b2%e5%ad%a6%e4%bc%9a%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%e3%81%ae%e3%81%94%e6%a1%88/",
+    "track": "official",
+    "summary_tried": "2026-12-29"
+  },
+  {
+    "date": "2026-12-28",
+    "category": "CT",
+    "importance": "低",
+    "headline": "日本の診断画像サービス市場 ― AI画像診断、遠隔読影、次世代MRI・CT技術が切り拓く医療サービスの成長機会 - ニコニコニュース",
+    "summary": "",
+    "why": "",
+    "source": "ニコニコニュース",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PVTNEZWRYMGdNeTFwYm5YLUxoOVJjZXo2MnR0ZlAySFNtbHA2SlBVUzNEOVkyaUYwQzBoTHhsRGZYYkYwalhXTXpuVlMtcjVYUFBlUzdZTjNuSkZxb1FVTXZrVkZHVGVCSDh3WlVUMVUtaGp0Z3FicXQwTQ?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-29"
+  },
+  {
+    "date": "2026-12-28",
+    "category": "その他",
+    "importance": "低",
+    "headline": "正しい知識持って／新庄小 放射線学ぶ出前授業 - AGARA 紀伊民報",
+    "summary": "田辺市の新庄小学校で１７日、５・６年生を対象に放射線について学ぶ授業があった。児童は診療放射線技師...",
+    "why": "",
+    "source": "AGARA 紀伊民報",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WSWpuamtDZ19FNE9QZkhGUGgwaWVEQUFCaUVKczh5QnRudjk5ekNhR0tNTXFVRHZicjJxUFVLX3R3QzZjRTliR2p6WWloQ280bmw5M25DQmdTa3h2TU5R?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-29"
+  },
+  {
+    "date": "2026-12-28",
     "category": "学術",
     "importance": "中",
     "headline": "［お知らせ］英語論文誌オンラインジャーナル等のアクセス障害について",
@@ -2321,77 +2393,5 @@
     "url": "https://www.jsum.or.jp/members/news/20261207/?utm_source=rss&utm_medium=rss&utm_campaign=20261207",
     "track": "general",
     "summary_tried": "2026-12-08"
-  },
-  {
-    "date": "2026-12-07",
-    "category": "その他",
-    "importance": "中",
-    "headline": "ホームページメンテナンスのお知らせ（2026年12月9日 10:00）",
-    "summary": "平素より当ホームページをご利用いただき、誠にありがとうございます。 下記の日程において、ホームページメンテナンスを実施いたします。",
-    "why": "",
-    "source": "日本核医学会",
-    "url": "https://jsnm.org/archives/10480/",
-    "track": "official",
-    "summary_tried": "2026-12-07"
-  },
-  {
-    "date": "2026-12-07",
-    "category": "制度",
-    "importance": "中",
-    "headline": "［案内板］技術士制度・試験講習会（日本原子力学会主催）のご案内",
-    "summary": "日本原子力学会主催で、2027年2月20日（土）に技術士制度・試験講習会（zoom）を開催致します。",
-    "why": "",
-    "source": "日本放射線技術学会",
-    "url": "https://www.jsrt.or.jp/data/news/70885/",
-    "track": "general",
-    "summary_tried": "2026-12-07"
-  },
-  {
-    "date": "2026-12-07",
-    "category": "学術",
-    "importance": "中",
-    "headline": "［案内板-再掲］第33回日本産婦人科乳腺医学会",
-    "summary": "第33回日本産婦人科乳腺医学会を2027年3月14日（日）、 札幌市の札幌コンベンションセンター（札幌市白石区東札幌6条1丁目1-1）にて開催いたします。",
-    "why": "",
-    "source": "日本放射線技術学会",
-    "url": "https://www.jsrt.or.jp/data/news/69419/",
-    "track": "general",
-    "summary_tried": "2026-12-07"
-  },
-  {
-    "date": "2026-12-07",
-    "category": "MRI",
-    "importance": "中",
-    "headline": "第11回 DWIBS同好会 ～乳腺DWIBSについて～",
-    "summary": "第11回 DWIBS同好会 ～乳腺DWIBSについて～12月23日（水）に第11回DWIBS同好会を開催します。",
-    "why": "",
-    "source": "MRIfan.net",
-    "url": "https://mrifan.net/modality/ge/23362",
-    "track": "official",
-    "summary_tried": "2026-12-07"
-  },
-  {
-    "date": "2026-12-07",
-    "category": "CT",
-    "importance": "低",
-    "headline": "静岡県内初 動物の高度な治療を行う「2次病院」完成 MRIやCTなど最新の医療機器も 2027年1月開院＝浜松市中央区 - Excite エキサイト",
-    "summary": "",
-    "why": "",
-    "source": "Excite エキサイト",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zdWt1WTlJeDF3TFhnWjkxeFpuUmRFWmtFaWVPVGxuUmZaS0ZWZmQtODc5UFlaTlg4Y3dTUms5cnIyaUxJb0NySHVQdThMVU1WbWstekpCSU5fWkxyemF3QmE4ZzRaZENlSjlGMW13?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-07"
-  },
-  {
-    "date": "2026-12-06",
-    "category": "放射線治療",
-    "importance": "低",
-    "headline": "即時適応放射線治療と緩和的放射線治療ガイドラインに国内外で注目集まる - 日経メディカル",
-    "summary": "2026年11月12日から14日に千葉市美浜区で開催された第39回日本放射線腫瘍学会学術大会（JASTRO2026）では、米国放射線腫瘍学会（ASTRO）で最高経営責任者（CEO）を務めるVivekS.Kavadi氏が来日し、基調講演を行ったほか、ASTRO-ESTRO-JAST…",
-    "why": "",
-    "source": "日経メディカル",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb09LYVZ0Rm1xMm5MT2xaVFEtajJMUlliUWRpUjFhMGpGWHRzTWJUZUg4enN3SEhLZWg4ZjhCS1FkUXVja3BrUkFTQS1vZTkwOEQ3WmFxZ3NRTl9IQ2JHVGtPeElxeUVZaTN4bUlOS1ROZjh1LThBb0tVaXNSRWxEbTlfUlhDNVhnUlZF?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-07"
   }
 ]
