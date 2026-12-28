@@ -1,6 +1,5 @@
 """Keep the original KanLog URL aligned with the published GitHub Pages files."""
 import concurrent.futures
-import json
 import os
 from pathlib import Path, PurePosixPath
 import subprocess
@@ -22,7 +21,7 @@ paths = subprocess.check_output(
 files = [name for name in paths if name == "index.html" or name.startswith("beer-save/")]
 required = {"index.html", "beer-save/index.html", "beer-save/log.html",
             "beer-save/manifest.webmanifest", "beer-save/sw.js",
-            "beer-save/beer-catalog.json", "beer-save/beer-store.js"}
+            "beer-save/beer-store.js"}
 assert required <= set(files)
 assert all((SOURCE / name).is_file() and not (SOURCE / name).is_symlink()
            and ".." not in PurePosixPath(name).parts for name in files)
@@ -40,12 +39,6 @@ def verify(name):
         raise RuntimeError("New Pages has not published this revision: " + name)
     return name, data
 
-catalog = json.loads((SOURCE / "beer-save/beer-catalog.json").read_bytes())
-assert isinstance(catalog["version"], str)
-assert catalog["products"] and all(
-    isinstance(product["janCode"], str) and isinstance(product["productName"], str)
-    for product in catalog["products"]
-)
 changed = [name for name in files if not (DEST / name).is_file()
            or (DEST / name).read_bytes() != (SOURCE / name).read_bytes()]
 if changed or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
