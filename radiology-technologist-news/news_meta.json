@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-28T04:24+09:00",
-  "added": 4,
+  "checked_at": "2026-12-28T14:30+09:00",
+  "added": 10,
   "total": 200,
   "sources": {
     "医療機能評価機構": {
@@ -12,7 +12,7 @@
       "last_ok": "2026-12-28"
     },
     "日本放射線技術学会": {
-      "listed": 53,
+      "listed": 55,
       "picked": 5,
       "last_ok": "2026-12-28"
     },
@@ -27,7 +27,7 @@
       "last_ok": "2026-12-28"
     },
     "厚生労働省": {
-      "listed": 189,
+      "listed": 185,
       "picked": 0,
       "last_ok": "2026-12-28"
     },
@@ -59,7 +59,7 @@
     "愛媛県診療放射線技師会": {
       "listed": 0,
       "picked": 0,
-      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1798399431\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1798399431\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
+      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1798435716\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1798435716\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
       "last_ok": "2026-11-28",
       "failing_since": "2026-11-28",
       "failing_days": 31,
@@ -71,8 +71,8 @@
       "last_ok": "2026-12-28"
     },
     "高知県診療放射線技師会": {
-      "listed": 167,
-      "picked": 1,
+      "listed": 169,
+      "picked": 3,
       "last_ok": "2026-12-28"
     },
     "DCIS研究会": {
@@ -81,9 +81,10 @@
       "last_ok": "2026-12-28"
     },
     "日本放射線腫瘍学会": {
-      "listed": 33,
-      "picked": 0,
-      "last_ok": "2026-12-28"
+      "error": "URLError: <urlopen error timed out>",
+      "last_ok": "2026-12-28",
+      "failing_since": "2026-12-28",
+      "failing_days": 1
     },
     "日本医学物理学会": {
       "listed": 10,
@@ -252,8 +253,8 @@
       "last_ok": "2026-12-28"
     },
     "要約": {
-      "tried": 1,
-      "filled": 1,
+      "tried": 6,
+      "filled": 4,
       "remaining": 0
     },
     "香川県技師会の予定表": {
