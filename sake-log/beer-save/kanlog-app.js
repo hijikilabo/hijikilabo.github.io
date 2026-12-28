@@ -438,7 +438,7 @@
     $('productError').hidden=true;$('barcodeNote').textContent=message;$('barcodeChoices').replaceChildren();open('productDialog');
   }
   function lookupJan(){
-    const plan=window.KanBarcode.lookup($('janCode').value,availableProducts(),window.BeerCatalog?.products||[]);
+    const plan=window.KanBarcode.lookup($('janCode').value,availableProducts(),[]);
     $('barcodeChoices').replaceChildren();
     const apply=p=>{fillProduct({...p,janCode:plan.janCode});$('barcodeChoices').replaceChildren();$('barcodeNote').textContent=plan.reviewReason||'缶の商品名・容量・度数を確認して保存してください。まだ飲酒は記録していません。';};
     if(plan.candidates.length===1)apply(plan.candidates[0]);
@@ -665,13 +665,11 @@
     repo=S.open(localStorage);state=repo.get();blocked=repo.hasConflict();
     if(M){let raw=null;try{raw=localStorage.getItem(M.BACKUP_KEY);}catch(_){}backupMeta=M.backupMeta(raw);try{backupTracked=JSON.parse(raw)?.firstSeenAt===backupMeta.firstSeenAt;}catch(_){backupTracked=false;}$('appVersion').textContent='このアプリの版：'+M.VERSION;}
     cursor=B.currentDay(state).slice(0,7);$('countDay').value=B.currentDay(state);$('dayCount').value=B.aggregate(state,k=>k===B.currentDay(state)).count;
-    // The catalog is a separate data file fetched at start-up (kanlog-catalog.js); the app works without it.
-    const showCatalog=(cat,loading)=>{$('beerCatalogInfo').textContent=cat?'JAN '+cat.products.length+'件 / 確認 '+window.KanCatalog.checkedOn(cat)+'。辞書にない商品は手動で登録できます。容量や度数は缶の表示を確認してください。':loading?'商品辞書を読み込んでいます…':'商品辞書を読み込めませんでした。手動登録は利用できます。通信できる状態で開き直すと読み込みます。';};
-    showCatalog(null,!!window.KanCatalog);
-    if(window.KanCatalog)window.KanCatalog.load().then(({catalog})=>{if(catalog)window.BeerCatalog=catalog;showCatalog(catalog,false);});
+    // Versions before 2026-12-28 kept a copy of the product list from maker sites; remove it.
+    try{window.indexedDB?.deleteDatabase('kanlog-catalog');}catch(_){}
     if(blocked)note('旧画面から記録が変更されています。JSONを退避して内容を確認してください。保存は停止しています。',true);
     render();
-    const barcode=window.KanBarcode.create({getState:()=>state,getCatalog:()=>window.BeerCatalog?.products||[],onReview:(p,message)=>guard(()=>openProduct(p,false,message))});
+    const barcode=window.KanBarcode.create({getState:()=>state,onReview:(p,message)=>guard(()=>openProduct(p,false,message))});
     for(const id of ['beerLiveButton','pickerBarcode'])$(id).onclick=()=>guard(()=>{ensureWrite();close('productPicker');barcode.start();});
     // With nothing registered yet, an empty picker is a dead end: go straight to the scanner.
     $('chooseProduct').onclick=()=>guard(()=>{ensureWrite();if(!availableProducts().length){barcode.start();return;}renderPicker();open('productPicker');});

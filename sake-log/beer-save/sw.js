@@ -1,6 +1,6 @@
-const CACHE='beer-save-kanlog-20261224-easy';
+const CACHE='beer-save-kanlog-20261228-own';
 const PREFIX='beer-save-';
-const ASSETS=['./','./index.html','./log.html','./kanlog.css','./kanlog-theme.js','./icon-forest.png','./icon-linen.png','./kanlog-app.js','./kanlog-maintenance.js','./beer-core.js','./beer-store.js','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./icon-maskable-512.png','./kanlog-catalog.js','./beer-catalog.json','./beer-recognition.js','./beer-live-barcode.js','./beer-camera-ui.js','./vendor/zxing-browser-0.2.1.min.js'];
+const ASSETS=['./','./index.html','./log.html','./kanlog.css','./kanlog-theme.js','./icon-forest.png','./icon-linen.png','./kanlog-app.js','./kanlog-maintenance.js','./beer-core.js','./beer-store.js','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./icon-maskable-512.png','./beer-recognition.js','./beer-live-barcode.js','./beer-camera-ui.js','./vendor/zxing-browser-0.2.1.min.js'];
 const ROOT=new URL('./',self.location.href);
 const URLS=new Set(ASSETS.map(path=>new URL(path,ROOT).href));
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS.map(path=>new Request(new URL(path,ROOT).href,{cache:'reload'})))).then(()=>self.skipWaiting())));
