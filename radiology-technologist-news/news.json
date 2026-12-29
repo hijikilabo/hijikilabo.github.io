@@ -1,5 +1,53 @@
 [
   {
+    "date": "2026-12-29",
+    "category": "制度",
+    "importance": "中",
+    "headline": "【厚生労働省医政局医事】（周知依頼）重要 第2報 医師の資格確認及び本人確認の徹底について",
+    "summary": "日本専門医機構から公表された個人情報漏えい事案 第２報において、医籍登録番号等の医師資格に関する情報に加え、一部の医師については医師免許証の画像の漏えいも確認されたため、改めて通知を発出したことについて、会員および関係者への再度周知依頼がございました。",
+    "why": "",
+    "source": "日本医学放射線学会",
+    "url": "https://www.radiology.jp/member_info/relation/20261229_01.html",
+    "track": "general",
+    "summary_tried": "2026-12-30"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "教育",
+    "importance": "中",
+    "headline": "「第19回治療部会」開催のお知らせ",
+    "summary": "",
+    "why": "",
+    "source": "香川県診療放射線技師会",
+    "url": "https://kagawart.jp/article/data.php?nid=514",
+    "track": "official",
+    "summary_tried": "2026-12-30"
+  },
+  {
+    "date": "2026-12-29",
+    "category": "その他",
+    "importance": "低",
+    "headline": "一切嘘をつかずに、自分の職業をなるべく犯罪っぽく説明してほしい→放射線技師「人を動けない状態にして放射線を浴びせる」 - Togetter",
+    "summary": "一切嘘をつかずに、 自分の職業をなるべく犯罪っぽく説明してほしい。 放射線技師の投稿 人を動けない状態にして放射線を浴びせる ヤダ。",
+    "why": "",
+    "source": "Togetter",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0ybGM0VDREb1pPYnpyRi1uYkQ4N3hKejRzVldTcl9seTNCUVBydUtDMDRySWdhZnNtWHFId0RiOGlpdTN2bWc?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-30"
+  },
+  {
+    "date": "2026-12-29",
+    "category": "その他",
+    "importance": "低",
+    "headline": "SGヘルスケア、アルマトイに画像診断センター3号店を開設 - 더파마뉴스",
+    "summary": "",
+    "why": "",
+    "source": "더파마뉴스",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajVkYjhDQVZxcGUtTC1GeXBuMkVJQnVTejVwR0lfcVVYYUJkX0ZiZ2dkWXVHLWNrVXBuZ0VGYTQtZEhkQ2hhX0pVOGVoWURNTEw0V21qOHZBc2phZ3d0MHJkbXM5WEhUckFQMk0tZUNsdkprNVBfUFkwMFlTN2V3TDIwNU9fMk0?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-30"
+  },
+  {
     "date": "2026-12-07",
     "category": "核医学",
     "importance": "中",
@@ -2343,54 +2391,6 @@
     "why": "",
     "source": "日本医学放射線学会",
     "url": "https://www.radiology.jp/next/info/20261209.html",
-    "track": "general",
-    "summary_tried": "2026-12-09"
-  },
-  {
-    "date": "2026-12-09",
-    "category": "検診",
-    "importance": "中",
-    "headline": "胃がん検診専門技師カリキュラム公開のお知らせ",
-    "summary": "「日本消化器がん検診学会 胃がん検診専門技師カリキュラム」を公開しました。 学習や指導の指針として、ぜひご活用ください。",
-    "why": "",
-    "source": "日本消化器がん検診学会",
-    "url": "https://www.jsgcs.or.jp/news/archives/1160",
-    "track": "general",
-    "summary_tried": "2026-12-09"
-  },
-  {
-    "date": "2026-12-09",
-    "category": "放射線治療",
-    "importance": "低",
-    "headline": "［論壇］北部医療センター 放射線治療装置の導入を 嘉陽宗一郎 - 沖縄タイムス社",
-    "summary": "",
-    "why": "",
-    "source": "沖縄タイムス社",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtRXBzbFl2TWtpUlFGMWZYb21GeXJCdWp0a2Nxa2FwWmI1VmJzME9UaFloRkF4cExEZWdNUFZXNjBvQUVVSmh5TTlkQlg0R0ZKeDF3bHlkRG5ldE13Q1E?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-09"
-  },
-  {
-    "date": "2026-12-08",
-    "category": "その他",
-    "importance": "低",
-    "headline": "Sectra、NHS Scotland全域で画像診断システムの展開を完了 - Securities.io",
-    "summary": "Sectraは2026年12月8日、スコットランドの全国画像診断契約の対象となる15のNHSボードすべてで、放射線科および乳房画像診断向けのSectra One Cloudが稼働を開始したと発表した。",
-    "why": "",
-    "source": "Securities.io",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWtHUndzeUhMQ1VBMS1pN3lRMnc0Uk5qcmF5ZXJSc2VNVkF1SzRlYlhtODYtRHl0ZzRtUFNXejdxVF9hU2FsWmJtRmh0OWFLM3M3YnFlMEVUYklsS05RWTZwU0Qya1MwVzV6SG5HWDhjdC1ZT3U2VjYwWkdra3VVSjdnY3I3Rnc0cExCazdJUkxIS1EzdVZKTw?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-09"
-  },
-  {
-    "date": "2026-12-09",
-    "category": "放射線治療",
-    "importance": "低",
-    "headline": "小児脳への放射線照射は、脳腫瘍リスクを高めるか／JAMA｜CareNet.com - CareNet.com",
-    "summary": "この数十年間に、米国およびカナダの一部の州では、小児に対する電離放射線を用いた医療画像検査の利用が大幅に増加しているという。このような画像検査は迅速な診断と適時の臨床管理を可能にするが、小児は細胞分裂が活発で余命が長いため、放射線誘発性のがんに対し、とくに感受性が高いとされる。",
-    "why": "",
-    "source": "CareNet.com",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40S3h3N0lkVmNkUW9ESUZPbXRQTF8wbS1TQWtyVWxlcTVYcGdLODVGbTRhUWZ1aEd2Y19WRjRsc0w5OVpNVkFGSUpmWE5MdW9LM3R6LVlIZGI4OWRObUYw?oc=5",
     "track": "general",
     "summary_tried": "2026-12-09"
   }

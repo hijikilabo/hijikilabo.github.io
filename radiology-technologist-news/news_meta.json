@@ -1,176 +1,176 @@
 {
-  "checked_at": "2026-12-29T15:03+09:00",
-  "added": 7,
+  "checked_at": "2026-12-30T04:37+09:00",
+  "added": 3,
   "total": 200,
   "sources": {
     "医療機能評価機構": {
       "picked": 3,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "PMDA": {
       "picked": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本放射線技術学会": {
       "listed": 55,
       "picked": 5,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本医学放射線学会": {
       "listed": 10,
       "picked": 5,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本核医学会": {
       "listed": 10,
       "picked": 1,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "厚生労働省": {
       "listed": 186,
       "picked": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本消化器がん検診学会": {
       "listed": 43,
       "picked": 5,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本磁気共鳴専門技術者認定機構": {
       "listed": 80,
       "picked": 3,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "香川県診療放射線技師会": {
       "listed": 10,
       "picked": 5,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本放射線技術学会 中国・四国支部": {
       "listed": 10,
       "picked": 5,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "岡山県診療放射線技師会": {
       "listed": 10,
       "picked": 4,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "愛媛県診療放射線技師会": {
       "listed": 0,
       "picked": 0,
-      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1798524125\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1798524125\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
+      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1798572968\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1798572968\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
       "last_ok": "2026-11-28",
       "failing_since": "2026-11-28",
-      "failing_days": 32,
+      "failing_days": 33,
       "alerted": true
     },
     "徳島県診療放射線技師会": {
       "listed": 5,
       "picked": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "高知県診療放射線技師会": {
       "listed": 170,
       "picked": 4,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "DCIS研究会": {
       "listed": 10,
       "picked": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本放射線腫瘍学会": {
       "listed": 33,
       "picked": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本医学物理学会": {
       "listed": 10,
       "picked": 1,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本磁気共鳴医学会": {
       "listed": 10,
       "picked": 3,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本IVR学会": {
       "listed": 10,
       "picked": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本超音波医学会": {
       "listed": 10,
       "picked": 5,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本核医学技術学会": {
       "listed": 10,
       "picked": 1,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本CT技術学会": {
       "listed": 5,
       "picked": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本乳癌検診学会": {
       "listed": 35,
       "picked": 5,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本CT検診学会": {
       "listed": 344,
       "picked": 4,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本放射線治療専門放射線技師認定機構": {
       "listed": 1,
       "picked": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本乳腺甲状腺超音波医学会": {
       "listed": 10,
       "picked": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本超音波検査学会": {
       "listed": 10,
       "picked": 3,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本X線CT専門技師認定機構": {
       "listed": 83,
       "picked": 1,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本乳癌学会": {
       "listed": 10,
       "picked": 1,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "MRIfan.net": {
       "listed": 10,
       "picked": 3,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "PMDA回収クラスI": {
       "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_ok": "2026-12-28",
       "failing_since": "2026-12-29",
-      "failing_days": 1
+      "failing_days": 2
     },
     "PMDA回収クラスII": {
       "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "last_ok": "2026-12-28",
       "failing_since": "2026-12-29",
-      "failing_days": 1
+      "failing_days": 2
     },
     "造影剤の供給状況": {
       "listed": 235,
       "limited": 35,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本放射線技術学会雑誌": {
       "feed_entries": 13,
@@ -178,7 +178,7 @@
       "contents_items": 1,
       "listed": 13,
       "added": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本消化器がん検診学会雑誌": {
       "feed_entries": 0,
@@ -186,7 +186,7 @@
       "contents_items": 17,
       "listed": 17,
       "added": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本乳癌検診学会誌": {
       "feed_entries": 0,
@@ -194,7 +194,7 @@
       "contents_items": 29,
       "listed": 29,
       "added": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本磁気共鳴医学会雑誌": {
       "feed_entries": 1,
@@ -202,7 +202,7 @@
       "contents_items": 13,
       "listed": 14,
       "added": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "医学物理": {
       "feed_entries": 0,
@@ -210,7 +210,7 @@
       "contents_items": 11,
       "listed": 11,
       "added": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "核医学": {
       "feed_entries": 0,
@@ -218,7 +218,7 @@
       "contents_items": 10,
       "listed": 10,
       "added": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "医用画像情報学会雑誌": {
       "feed_entries": 0,
@@ -226,7 +226,7 @@
       "contents_items": 5,
       "listed": 5,
       "added": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "Medical Imaging Technology": {
       "feed_entries": 0,
@@ -234,7 +234,7 @@
       "contents_items": 11,
       "listed": 11,
       "added": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "日本インターベンショナルラジオロジー学会雑誌": {
       "feed_entries": 10,
@@ -242,7 +242,7 @@
       "contents_items": 8,
       "listed": 9,
       "added": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "超音波検査技術": {
       "feed_entries": 1,
@@ -250,52 +250,52 @@
       "contents_items": 10,
       "listed": 11,
       "added": 0,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "要約": {
-      "tried": 4,
-      "filled": 1,
+      "tried": 0,
+      "filled": 0,
       "remaining": 0
     },
     "香川県技師会の予定表": {
       "listed": 3,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "愛媛県技師会の行事予定": {
       "listed": 0,
       "last_ok": "2026-11-28",
       "failing_since": "2026-11-28",
-      "failing_days": 32,
+      "failing_days": 33,
       "alerted": true
     },
     "JABTS学術集会": {
       "listed": 1,
       "empty_ok": true,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "MR認定研究会・セミナー": {
       "listed": 16,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "精中機構の講習会": {
       "listed": 0,
       "last_ok": "2026-12-22",
       "failing_since": "2026-12-22",
-      "failing_days": 8,
+      "failing_days": 9,
       "alerted": true
     },
     "技師会の研修一覧": {
       "listed": 31,
       "upcoming": 26,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "香川県技師会のお知らせ(別枠)": {
       "listed": 8,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "香川県技師会の求人": {
       "listed": 2,
-      "last_ok": "2026-12-29"
+      "last_ok": "2026-12-30"
     },
     "メール通知": {
       "result": "no-items",
