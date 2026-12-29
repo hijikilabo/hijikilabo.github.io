@@ -1,6 +1,54 @@
 [
   {
     "date": "2026-12-07",
+    "category": "核医学",
+    "importance": "中",
+    "headline": "第57回 核医学研究会（冬季夢工房）",
+    "summary": "",
+    "why": "",
+    "source": "日本放射線技術学会 中国・四国支部",
+    "url": "https://jsrt-chushi.jp/?p=6341",
+    "track": "official",
+    "summary_tried": "2026-12-29"
+  },
+  {
+    "date": "2026-12-29",
+    "category": "放射線治療",
+    "importance": "中",
+    "headline": "第1回高知放射線治療技術研究会開催のお知らせ",
+    "summary": "",
+    "why": "",
+    "source": "高知県診療放射線技師会",
+    "url": "http://www.kochi-art.org/kouchichiryou20270123.pdf",
+    "track": "official",
+    "summary_tried": "2026-12-29"
+  },
+  {
+    "date": "2026-12-29",
+    "category": "その他",
+    "importance": "低",
+    "headline": "正しい知識持って 放射線学ぶ出前授業、和歌山県田辺市新庄小 - AGARA 紀伊民報",
+    "summary": "和歌山県田辺市の新庄小学校で１７日、５・６年生を対象に放射線について学ぶ授業があった。児童は診療放射線技師の柴田歩さんから、放射線が身...",
+    "why": "",
+    "source": "AGARA 紀伊民報",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5icUdOejdJMmROUzB1TVZHX3I3bEZCUjRWZ0ktYXBXZDJOaWZKeDNEZmV6WENtaXpiVHpVWi04b0kwZTl1dmFTX0RQTHhhdkk?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-29"
+  },
+  {
+    "date": "2026-12-29",
+    "category": "学術",
+    "importance": "中",
+    "headline": "What's New - 日本医学放射線学会",
+    "summary": "",
+    "why": "",
+    "source": "日本医学放射線学会",
+    "url": "https://news.google.com/rss/articles/CBMirg1BVV95cUxOWDJzSkpibDZlZU1rRkhtblkwZktsalY5Y3lub3FaZ1diN3ppQTdEVHJXMmJmVGwwbGV0c0xMcHRuZHIxNmV6Z1NLcXI1MlRXRDM0ZzJUUzJxdEgwOFV2V2lTaXE2VjRQT1RabXktWlNocFBQd0lpSEc2djRZNkVwWDhpVkJRX185S0FXeFJuRUE4dERHTlhyeWk1ZXY4bHFHMmY2WmloZFB4NTJWN2s4bEF3QS1JSHRnUnVPRElzaTdrbWhjZlB1QXVQV2JjZGs3NVZ0U3JDZEhWOFlEbE03alI1UFNPQzlxNTI0SUpKbWtnTmZWcllvRUVLR1RhaWFNZnRzeHl5bE9EWVdnOWVpX0wxOXhXRmxFWERFZVRHUGY3NnozSTN3MjJjNDBXWFJCN1hRTlpYdTRlLWRqY0d5dVF6MWhfbDN6cmptY3V1OUZQOFhpM3NJNlIzYkVmb1NCa24yb0tORHktcTJtSHV6X3dYdEh4Q1JYMmVIbGtkNDIzWWwwVFNEaUVwSkdHbTYxeURZcGNMT1lQaUxkakJ2WEpUSkRpLThoMHk0aWZDZ2RDRU5Gajd4dm1taVFPYmJpVVkzZmJ4N2NYV2gyZTEwMlJKRGtvM3YzS2dQQ0FocHRYZG1ab2FDQlprRlJwN0Q5dmhWV3Y2eU9JWGlRcmZESmFScG82YzhfbklQY190c1EydkoyWHRwcF9EdHpNYzR3Y084YldaUEFSUFo0QVBMbE02NG9kdmE2ejFEN3hvcUFHVm53cVJPc0w1YURrSWE4T1lndHFRQ2pkbjRZdmVVbGY4bXZqS05Kd2xYMnJTNEF5OGdFWFV0ZmdObVpjQnFPdk1zbHVoempYcGczQmNNelhFdW1fTGpyYWdlb3JzeE9jYjRueUw1azkwUFVnQ18xbng2MmRUQ3ZvY0JLaE1Ua1dIdC1pMWxablVBck94eVBHNG13aGZhQ0J4TkFfYWZzaV9iZ0x0dVJwZUtqV2VmN3ZQMXE1cmVVak1MbFRtdjF3RXo4N2YyR2RWZnV3cm9aMzZuZ0J6ZEJjWlc0NnVxVzJaeUNidzlRbWg0aXNVa1E2dFBWQ2ZpMDJ5ZFBNWUowUTNBU1lNSlBXbW53TmctU3I2bkhmdTFaZkJZOF9SazJhaXpFUGhQeF84SHJLd0ZJUHNWZWNfdU9Gdl9GVGhuczdWV0kxaWZrVzl6SExSS2NGNnNsdjBDUEhjQUU0elVlXzZ0b016NnBkS1IzRnJtV2wzQWtOdlpPa2d5bWZudXVJZTNHR25TYWNvSkl4ZnJFX3NiWnhaVTJtOGo0Q3pNUndqTkZxc3IzT3JpNE9sbVl3MW42QWFZN3poYnRObE5IcFd0OVoyWkJtTk1lczhMSC1MRlVJcWJ6eDV0NDVEeXdqVXdRemVubmpjWEpGUV94RXRNbDJwRnJ2a0FackNmVFZteXNqb0ZEQXBFZENsTm1telBlb1pfTE51N3lWc1VlajZSdkRJZzkydVBrM3hwRVpyYUFIUGtfbEZRT3pJX2c2SWZwejdhRHRzbW1PdS1VU3BxWGhtaVlhaXIxTXk3TzhPbmJ3Zkg1czZKVW1ycnlsNFhITldHU2lXMmkyRnNYUGticFZKdk1RekxRWkNDRnlzUkhwY1VkaFk1VFNVOXgwZGc1NVlqWkM3eHYwV0l3cFczcnV1VW14c25wZ1ZLcHNMaDctMjhXTDdjbE53eFZfVHNWS19tMHBsMG1CUzgteVpRWHFnXzZ5SlBVR005VWg1ZTVxdXNZNVo1c2R6R1VQalRXV0JZYnAxNkxOTHBoZFpGZ05nSnpVOWlxVnVRQUg3aVFPWDZqSi1vdDFDZHpzYkN6bWt3cHNkSkZFZEVDY3pJekctNnNFbUlkOTUyUFRZdHZYTUIwM1hvRlpVTlV6b0Fxbmc2UlRXTTZuVDE4eE9UUWNPYUIzNWJrWnFPVmZjeTdjbWx4aHdOa2xpRlNELU1xR05FR3l3ZzNTdERCVlMzUV8yWVNsaWo3V0wtV3ZYMnNtaElWc0sxcVI3eU5rdDRTSEdLMnE1SFpvUGxsc29FNl9KbjRXRW5tSG1pdjlpaGtnMUhoVjMtbnlpOS1pYmpYbzV3SHV1bUwtT0xTbzUydGNLblQ2RFUwdWoxZ1ZpallJOHFjRUpLVXltUE5sUXBQTzhaVXBjWTVLdGtYMEQzZG1vLWF0ZGhNN0doM1hVT2tycU1wREVzWHF2UXpyb3ZJMmtpVVpaNVA0eENJY204ZF9ZX0pPME9zQmc?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-29"
+  },
+  {
+    "date": "2026-12-07",
     "category": "安全管理",
     "importance": "中",
     "headline": "第10回MR医療安全セミナー",
@@ -2345,53 +2393,5 @@
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40S3h3N0lkVmNkUW9ESUZPbXRQTF8wbS1TQWtyVWxlcTVYcGdLODVGbTRhUWZ1aEd2Y19WRjRsc0w5OVpNVkFGSUpmWE5MdW9LM3R6LVlIZGI4OWRObUYw?oc=5",
     "track": "general",
     "summary_tried": "2026-12-09"
-  },
-  {
-    "date": "2026-12-08",
-    "category": "AI",
-    "importance": "低",
-    "headline": "Rad AIのドクトル・ガーソンCEO：マイクロソフトのPowerScribe失速は放射線レポート市場を握る「一生に一度」の好機 - BigGo ファイナンス",
-    "summary": "Rad AIのドクトル・ガーソンCEOは、放射線科の真のボトルネックは画像の読影ではなくレポート作成にあり、放射線科医の時間の約75%を消費していると指摘する。ブ…",
-    "why": "",
-    "source": "BigGo ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxNk53Tk5hRTRBVXJUejYwS1pBeF9ucVFjMkc2ZG4wZzFOcEtNTjBWejBJekk2UEpCVHFaRTlDTThGcU1lOTJjREs5WUEwSUtINmlycW0yYTdNdw?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-09"
-  },
-  {
-    "date": "2026-12-08",
-    "category": "学術",
-    "importance": "低",
-    "headline": "宮内洋輔 診療放射線技師が日本放射線技術学会中部支部の「奨励賞」を受賞しました - 静岡がんセンター",
-    "summary": "画像診断室の宮内洋輔診療放射線技師が、11月28日から29日に開催された日本放射線技術学会中部支部の第18回中部放射線医療技術学術大会で「奨励賞」を受賞しました。この賞は、卒後15年未満で研究内容が優秀なものに対して贈られるものです。",
-    "why": "",
-    "source": "静岡がんセンター",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tdXRFUVMycWtLUXMyeDhKWmVkZFY1ZW14NGc2WDJLT2d1MXZ1aXlBaVRLNnBsY1dvSHpSQTN4RWlEcWRhNTFiMVNlc0Z6LVh0eURMR2FIRndzNnNFdWgxbk9RNHFtSGZqYnNERU9qSnVaV0Fv?oc=5",
-    "track": "official",
-    "summary_tried": "2026-12-08"
-  },
-  {
-    "date": "2026-12-08",
-    "category": "その他",
-    "importance": "低",
-    "headline": "訓練で搬送患者の放射線量を測定する放射線技師（中央）ら - ［福岡県］原子力災害想定し 医師らが手順確認 久留米大病院 - 写真・画像(1/1) - 西日本新聞me",
-    "summary": "",
-    "why": "",
-    "source": "西日本新聞me",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnRGxYWmRTRHJoendVZkZ1ZkgxZzk4TUpTY1VJYkF1ZFRTUks4QWhlN01tMzhiOWd4bmEyTnNpY2NtYXJ5TjVqMTdLdDNmNElMTXlUY29kVQ?oc=5",
-    "track": "official",
-    "summary_tried": "2026-12-08"
-  },
-  {
-    "date": "2026-12-07",
-    "category": "教育",
-    "importance": "中",
-    "headline": "「第19回治療部会」開催のお知らせ",
-    "summary": "",
-    "why": "",
-    "source": "香川県診療放射線技師会",
-    "url": "https://kagawart.jp/article/data.php?nid=514",
-    "track": "official",
-    "summary_tried": "2026-12-08"
   }
 ]

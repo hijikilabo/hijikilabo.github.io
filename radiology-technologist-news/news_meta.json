@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-29T08:58+09:00",
-  "added": 4,
+  "checked_at": "2026-12-29T15:03+09:00",
+  "added": 7,
   "total": 200,
   "sources": {
     "医療機能評価機構": {
@@ -23,7 +23,7 @@
     },
     "日本核医学会": {
       "listed": 10,
-      "picked": 2,
+      "picked": 1,
       "last_ok": "2026-12-29"
     },
     "厚生労働省": {
@@ -59,7 +59,7 @@
     "愛媛県診療放射線技師会": {
       "listed": 0,
       "picked": 0,
-      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1798502264\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1798502264\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
+      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1798524125\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1798524125\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
       "last_ok": "2026-11-28",
       "failing_since": "2026-11-28",
       "failing_days": 32,
@@ -71,8 +71,8 @@
       "last_ok": "2026-12-29"
     },
     "高知県診療放射線技師会": {
-      "listed": 169,
-      "picked": 3,
+      "listed": 170,
+      "picked": 4,
       "last_ok": "2026-12-29"
     },
     "DCIS研究会": {
@@ -253,8 +253,8 @@
       "last_ok": "2026-12-29"
     },
     "要約": {
-      "tried": 1,
-      "filled": 0,
+      "tried": 4,
+      "filled": 1,
       "remaining": 0
     },
     "香川県技師会の予定表": {
