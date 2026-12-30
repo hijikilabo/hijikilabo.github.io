@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-12-29",
+    "category": "学術",
+    "importance": "中",
+    "headline": "環境省「令和9年度放射線の健康影響に係る研究調査事業」新規研究課題の公募について - 日本診療放射線技師会",
+    "summary": "環境省では、令和9年度「放射線の健康影響に係る研究調査事業」における新規研究課題を募集しています。公募期間は2026年12月28日（月）から2027年1月18日（月）正午までです。応募方法等の詳細は環境省ホームページをご確認ください。",
+    "why": "応募条件と締切を確認しておきましょう。",
+    "source": "日本診療放射線技師会",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02M2pSeXdWdTlRY0FldzZBUTNoekRhN0hFX2NnY3lUaDFaVFN6aUUta0dZbTZFczZEV0ZrelhUN2Z6d05uM0ROeU56VXktTFlIZU8yallha1Y?oc=5",
+    "track": "official",
+    "summary_tried": "2026-12-31"
+  },
+  {
+    "date": "2026-12-30",
+    "category": "MRI",
+    "importance": "中",
+    "headline": "急性膵炎の診断，重症度判定においてMRIは勧められるか？ - 日本医学放射線学会",
+    "summary": "急性膵炎の診療においては，疾患そのものの診断に加え，成因診断，重症度判定，さらには局所および全身に生じうる合併症の評価に至るまで，画像診断の役割は極めて重要である。その中心となるのは造影CTであるが，CTにも限界があり […]…",
+    "why": "",
+    "source": "日本医学放射線学会",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Ya0x4dFotN1Qtcy1vTnZNT1V6UDZad1FDYkMzRU5raEhZc3Vyb1JnZmNWaUV6dXE5ZG11SXFiWjNyZnQteVhPUkdMYmRzcjBJLThMNQ?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-31"
+  },
+  {
+    "date": "2026-12-30",
+    "category": "MRI",
+    "importance": "中",
+    "headline": "肺癌の脳転移診断に頭部造影MRIは勧められるか？ - 日本医学放射線学会",
+    "summary": "脳は肺癌の遠隔転移として最も多い臓器であり，その診断は重要である。造影MRIの脳転移の診断能を，造影CTと比較検討した。 造影MRIは，単純MRI，造影CT，単純CTと比べて，脳病変の検出において高い感度を示し，より […]…",
+    "why": "",
+    "source": "日本医学放射線学会",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpRmFuRlB4anNJMzRVaTNYb3puaXM4NGNfcXJ5TVFicjN1cUdQc1ZMdFpiZHZ6R19faE9EMV9DTEwyYXRGRE9MQjV3WTRVMXp1b2ZReg?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-31"
+  },
+  {
+    "date": "2026-12-30",
+    "category": "放射線治療",
+    "importance": "低",
+    "headline": "寿泉堂病院放射線治療センター長 根本さん 特別功労賞 がん放射線治療の功績評価 - 47NEWS",
+    "summary": "郡山市の寿泉堂綜合病院で放射線治療センター長を務める根本建二さん（６９）は、がん放射線治療の発展・普及に尽くした功績が評価され、日本放射線腫瘍学会から特別功労賞に当たる「Ｇｏｌｄ Ｍｅｄａｌ」を贈ら…",
+    "why": "",
+    "source": "47NEWS",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rU0NSWlhZMjZpMjFzNktVV3N3Mm44cW9GNHJjZWpPRnBRdTJzTXVrYWNjSGlSQ2dRZWFnZkRNcUhzQTl5STM0bWRFUQ?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-31"
+  },
+  {
+    "date": "2026-12-29",
+    "category": "学術",
+    "importance": "中",
+    "headline": "特発性大腿骨頭壊死症の診断において勧められる画像検査は何か？ - 日本医学放射線学会",
+    "summary": "特発性大腿骨頭壊死症は厚生労働省の指定難病に認定されている。診断には，生検による組織学的検査でも100%の精度を得ることができないために，画像検査を含む複数の評価項目の組み合わせが必要とされる。また，病期・病型分類は臨 […]…",
+    "why": "",
+    "source": "日本医学放射線学会",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rZDA2cGdTS2hYVWxXaXhWTDR5Sl9va3l4RnVDVUlaWXVWbS1fN2c2TWFkLWZyeFlFY29LRlVTOVRTQTFyRG43b0dtN3RKMGtpR0FTSA?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-31"
+  },
+  {
     "date": "2026-12-30",
     "category": "その他",
     "importance": "中",
@@ -2333,65 +2393,5 @@
     "url": "https://jsrt-chushi.jp/?p=6318",
     "track": "general",
     "summary_tried": "2026-12-10"
-  },
-  {
-    "date": "2026-12-09",
-    "category": "教育",
-    "importance": "中",
-    "headline": "［案内板］日本医学物理士会「2026年度医学物理士セミナー③臨床試験と医学物理士との関わり」",
-    "summary": "日本医学物理士会では「 2026年度医学物理士セミナー③臨床試験と医学物理士との関わり」を下記のとおり開催いたします。 日々の診療で当たり前に使っている線量や分割回数・・・その一つひとつの裏には、多くの患者さんと医療者が関わった臨床試験があります。",
-    "why": "",
-    "source": "日本放射線技術学会",
-    "url": "https://www.jsrt.or.jp/data/news/70934/",
-    "track": "general",
-    "summary_tried": "2026-12-09"
-  },
-  {
-    "date": "2026-12-09",
-    "category": "教育",
-    "importance": "中",
-    "headline": "第66回総会時第8回医師研修会プログラムのご案内",
-    "summary": "第66回総会時 の第8回医師研修会は「オンデマンド配信」で開催いたします。 ご周知のとおり, 総合認定医の新規・更新 では、 本学会医師研修会（本部主催もしくは支部主催）の10単位取得が必修 となっておりますので奮ってご参加いただきますようお願い申し上げます。",
-    "why": "",
-    "source": "日本消化器がん検診学会",
-    "url": "https://www.jsgcs.or.jp/news/archives/1161",
-    "track": "general",
-    "summary_tried": "2026-12-09"
-  },
-  {
-    "date": "2026-11-10",
-    "category": "マンモグラフィ",
-    "importance": "中",
-    "headline": "乳房構成判定アトラスを公開しました。",
-    "summary": "",
-    "why": "",
-    "source": "日本乳癌検診学会",
-    "url": "https://www.jabcs.jp/pdf/breast_composition_judgment_atlas2026.pdf#d20261110",
-    "track": "general",
-    "summary_tried": "2026-12-09"
-  },
-  {
-    "date": "2026-12-08",
-    "category": "AI",
-    "importance": "低",
-    "headline": "AIの画像読影、エビデンス構築へ「予算確保を」　　規制改革WGで意見 - MEDIFAX web",
-    "summary": "政府の規制改革推進会議「医療・介護等ワーキング・グループ（WG）」は8日、がん検診における二重読影の見直しについて関係者からヒアリングした。医師1人とAIを組み合わせた読影体制の実現に向け、エビデン…",
-    "why": "",
-    "source": "MEDIFAX web",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WSWEyV2pTbFhlSEUxUDFSN1ZvZGlnNVNMYmlMWVpWNmRzd1pDVi1CSm9FZlFqWFdlNmpNbDR3ZjI2ZzkzQWQ0ZtIBTkFVX3lxTFBwY3BvVTd1eDFsNW1DeGhrRmpmSURYZ0VRNEFzYTdkZ2x0N0JfeXlOOWt5N1NrSlEtLV9WSTAyVTdtUUZxOEgwMjRhMmxWUQ?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-09"
-  },
-  {
-    "date": "2026-12-09",
-    "category": "その他",
-    "importance": "中",
-    "headline": "［案内板］JIRA「第23回医療機器導入実態調査」説明会のご案内",
-    "summary": "JIRA調査・研究委員会では、1988年から「医療機器の導入実態調査」を継続的に実施しております。",
-    "why": "対象者と回答期限を確認しておきましょう。",
-    "source": "日本放射線技術学会",
-    "url": "https://www.jsrt.or.jp/data/news/70913/",
-    "track": "general",
-    "summary_tried": "2026-12-09"
   }
 ]
