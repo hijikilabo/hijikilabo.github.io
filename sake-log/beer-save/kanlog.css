@@ -117,3 +117,55 @@ h1, h2, .pageTitle, .estimateTime, .metric strong { color: var(--green); }
 .controlCard .quickPick span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .controlCard .quickPick.selected{background:var(--hero-ink);color:var(--hero-bg);border-color:var(--hero-ink);font-weight:750}
 .monthToggle{display:flex;justify-content:space-between;width:100%;margin:12px 0}
+
+/* 今日の缶 */
+:root{--shelf:#003b2d;--lead:#004834;--tin0:#f0c468;--tin1:#f4a8b2;--tin2:#c8dc8a;--tin3:#9ad5df;--tin4:#c8b6ea;--tin5:#ffa981}
+:root[data-theme=linen]{--shelf:#fffdf7;--lead:#f4f0ec;--tin0:#986523;--tin1:#9c4860;--tin2:#64702c;--tin3:#366c78;--tin4:#64618d;--tin5:#a65125}
+body,.tabs{background:var(--shelf)}
+.app{max-width:550px;padding-inline:20px}
+.brand,.controlCard{background:var(--lead);margin-inline:-20px;padding:12px 20px}
+.brand{min-height:68px;gap:10px}
+.dateMark{margin-left:auto;font-size:13px}
+#themeSwitch{background:transparent;border:1px solid var(--line);border-radius:50%;width:44px;height:44px;min-height:44px;padding:0;font-size:23px}
+.controlCard{border:0;color:var(--ink);border-radius:0 0 36px 36px;padding-bottom:22px;box-shadow:0 10px 25px #001d1312}
+.canLead{display:grid;grid-template-columns:minmax(0,1fr) 34%;align-items:center;gap:10px;min-height:160px;padding-bottom:16px}
+#chooseProduct{border:0;padding:0;background:transparent}
+#themeBrandIcon{width:100%;display:block}
+#sessionBadge{font-size:13px;color:var(--green);letter-spacing:.04em}
+.productName{font-size:clamp(22px,5.8vw,29px);line-height:1.4;margin:9px 0;letter-spacing:.01em}
+#selectedFacts{font-size:14px;color:var(--ink);margin-bottom:4px}
+#productAlcohol,#dayBoundaryHint{font-size:13px}
+.canActions{display:flex;gap:10px}
+.canActions button{flex:1;margin:0;padding:9px;min-height:56px;font-size:17px;border-radius:28px}
+.canActions .finishAction{flex:.7;border-color:var(--green);color:var(--green)}
+.canActions .confirming{background:var(--soft);color:var(--ink)}
+#actionHint{color:var(--ink)}
+.canTotals{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px;margin-top:10px;min-height:44px}
+.canTotals h2{margin:0;font-size:16px}
+#canCount{font-size:20px;color:var(--green);margin-left:6px}
+#todayMetrics{font-size:14px;color:var(--muted)}
+#canStrip{display:flex;flex-wrap:wrap;gap:5px;padding:5px 0 12px;border-bottom:1px solid var(--line)}
+#canStrip:empty,#dayBoundaryHint:empty{display:none}
+#canStrip button{display:grid;justify-items:center;gap:10px;min-width:49px;padding:6px 1px 0;border:none;background:transparent}
+#canStrip small{font-size:12px;font-variant-numeric:tabular-nums}
+.tone0{--tone:var(--tin0)}.tone1{--tone:var(--tin1)}.tone2{--tone:var(--tin2)}.tone3{--tone:var(--tin3)}.tone4{--tone:var(--tin4)}.tone5{--tone:var(--tin5)}
+.tinyCan{width:22px;height:33px;display:block;margin:0 6px;border:2px solid var(--tone);border-radius:6px;position:relative;flex-shrink:0;background:linear-gradient(transparent 29%,var(--tone) 29% 70%,transparent 70%)}
+.tinyCan:before,.tinyCan:after{content:'';position:absolute;inset:-5px 1px auto;height:2px;background:var(--tone);border-radius:2px}
+.tinyCan:after{inset:auto 1px -4px}
+@media(prefers-reduced-motion:no-preference){.placed .tinyCan{animation:setCan .28s ease-out}@keyframes setCan{from{transform:translateY(-9px) rotate(-9deg);opacity:0}to{transform:none;opacity:1}}}
+.selectionHeading{margin:12px 0 0}
+.selectionHeading h2{font-size:18px}
+#homeView .textButton{font-size:14px;color:var(--green);min-height:44px}
+.shelfRow{display:flex;align-items:center;border-bottom:1px solid var(--line)}
+.shelfRow button{background:transparent;border:0}
+.shelfRow [data-pick]{display:flex;align-items:center;flex:1;gap:13px;min-width:0;text-align:left;padding:12px 0}
+.shelfRow span{flex:1;overflow-wrap:anywhere}
+.shelfRow small{display:block;font-size:13px;font-weight:400;margin-top:3px}
+.shelfRow .pin{width:44px;font-size:22px;color:var(--muted);padding:0}
+.shelfRow [aria-pressed=true]{color:var(--green)}
+#moreCans{display:block;margin:auto}
+.tabs{gap:0;padding-inline:8px}
+.tabs button{width:20%;max-width:105px;font-size:12px;padding:4px 0}
+.tabs button[aria-selected=true]{background:transparent;font-weight:800}
+.tabs #beerLiveButton{background:var(--lead);border:1px solid var(--line);color:var(--green);border-radius:18px;min-height:56px}
+@media(max-width:370px){#todayMetrics,#selectedFacts{font-size:13px}.shelfRow [data-pick]{gap:8px;font-size:14px}.canActions button{font-size:15px}.canLead{grid-template-columns:minmax(0,1fr) 30%}}

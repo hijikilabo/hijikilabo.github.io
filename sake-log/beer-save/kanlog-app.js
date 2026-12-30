@@ -88,7 +88,7 @@
   function switchView(view){
     currentView=view;
     for(const v of ['home','history','analysis','settings'])$(v+'View').hidden=v!==view;
-    for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-selected',String(b.dataset.view===view));
+    for(const b of document.querySelectorAll('nav button[data-view]'))b.setAttribute('aria-selected',String(b.dataset.view===view));
     renderFeedback();if(view==='home')fitName();
     window.scrollTo({top:0,behavior:'instant'});
   }
@@ -206,10 +206,89 @@
   function productLabel(p){return p.productName+' / '+p.volumeMl+'mL / '+p.alcoholPercent+'%';}
   function availableProducts(){return state.products.filter(p=>!p.archived);}
   function productOptions(first='銘柄を選択'){return '<option value="">'+first+'</option>'+availableProducts().map(p=>`<option value="${esc(p.id)}">${esc(productLabel(p))}</option>`).join('');}
-  function pick(pid){if(!availableProducts().some(p=>p.id===pid))return;selectedId=pid;renderHome();close('productPicker');}
+  const pinKey='kanlog_pinned_products_v1';
+  let pinned=[],shelfOpen=false,lastCanIds=null,previousStrip='';
+  try {
+    const stored=JSON.parse(localStorage.getItem(pinKey));
+    if(Array.isArray(stored))pinned=stored.filter(id=>typeof id==='string');
+  }catch{}
+  function pick(pid){
+    if(!availableProducts().some(p=>p.id===pid))return;
+    selectedId=pid;
+    close('productPicker');
+    renderHome();
+    window.scrollTo(0,0);
+  }
+  function togglePin(id){
+    const next=pinned.includes(id)?pinned.filter(k=>k!==id):[...pinned,id];
+    localStorage.setItem(pinKey,JSON.stringify(next));
+    pinned=next;
+    renderShelf();
+    renderPicker();
+  }
+  function tin(id){
+    let hash=0;
+    for(const ch of id)hash=(hash*31+ch.charCodeAt(0))>>>0;
+    return '<i aria-hidden="true" class="tinyCan tone'+(hash%6)+'"></i>';
+  }
+  function productRow(p){
+    const selected=selectedId===p.id,fixed=pinned.includes(p.id);
+    return `<div class="shelfRow">
+      <button type="button" data-pick="${esc(p.id)}" aria-pressed="${selected}">
+      ${tin(p.id)}<span>${esc(p.productName)}<small>${p.volumeMl} mL　·　${p.alcoholPercent}%</small></span>
+      ${selected?'✓':''}</button>
+      <button type="button" class="pin" data-pin="${esc(p.id)}" aria-pressed="${fixed}"
+        aria-label="${esc(p.productName)}を固定">${fixed?'★':'☆'}</button></div>`;
+  }
+  function renderShelf(){
+    const products=availableProducts(),byId=new Map(products.map(p=>[p.id,p]));
+    const fixed=pinned.filter(id=>byId.has(id));
+    const recent=B.recentProducts(state,products.length).map(p=>p.id);
+    const ids=new Set([...fixed,selectedId,...recent,...byId.keys()]);
+    ids.delete(null);
+    const limit=Math.max(3,new Set([...fixed,selectedId]).size);
+    const shown=[...ids].filter(id=>byId.has(id)).slice(0,shelfOpen?ids.size:limit);
+    const markup=shown.map(id=>productRow(byId.get(id))).join('');
+    if($('recentProducts').innerHTML!==markup)$('recentProducts').innerHTML=markup;
+    $('allProducts').textContent='すべて（'+products.length+'） 〉';
+    $('moreCans').hidden=products.length<=limit;
+    $('moreCans').textContent=shelfOpen?'閉じる ⌃':'もっと見る ⌄';
+    $('moreCans').setAttribute('aria-expanded',String(shelfOpen));
+  }
+  $('moreCans').onclick=()=>{shelfOpen=!shelfOpen;renderShelf();};
   function renderPicker(){
-    const products=availableProducts();
-    $('pickerProducts').innerHTML=products.length?products.map(p=>`<button type="button" data-pick="${esc(p.id)}"><strong>${nameHTML(p.productName)}</strong><small>${p.volumeMl}mL / ${p.alcoholPercent}%${p.id===selectedId?' · 選択中':''}</small></button>`).join(''):'<p class="empty">選べるお酒がありません。<br>バーコードか手動で登録できます。削除した銘柄は設定から戻せます。</p>';
+    const query=$('canSearch').value.trim().normalize('NFKC').toLowerCase();
+    const products=availableProducts().filter(p=>productLabel(p).normalize('NFKC').toLowerCase().includes(query));
+    $('pickerProducts').innerHTML=products.map(productRow).join('')||
+      '<p class="hint">該当する銘柄がありません。バーコードか手動で登録できます。</p>';
+  }
+  $('canSearch').oninput=renderPicker;
+  function renderCans(day,a){
+    const drinks=state.drinks.filter(d=>B.recordDay(d)===day)
+      .sort((left,right)=>Date.parse(left.startedAt)-Date.parse(right.startedAt));
+    $('canCount').textContent=a.count+'本';
+    const alcohol=a.count&&a.alcohol.unknown===a.count?'—':decimal(a.alcohol.value)+' g';
+    const cost=a.count&&a.spending.unknown===a.count?'価格未入力':money(a.spending.value);
+    $('todayMetrics').textContent='純アルコール '+alcohol+'　'+cost;
+    const notes=[];
+    if(state.settings.dayStartHour)notes.push(state.settings.dayStartHour+'時区切り');
+    if(a.unknownDetails)notes.push('本数のみ '+a.unknownDetails+'本');
+    if(a.alcohol.unknown)notes.push('純アルコール不明 '+a.alcohol.unknown+'本を除く');
+    if(a.spending.unknown&&a.spending.unknown<a.count)notes.push('価格未入力 '+a.spending.unknown+'本を除く');
+    $('dayBoundaryHint').textContent=notes.join(' · ');
+    const strip=$('canStrip');
+    const markup=drinks.map((d,n)=>`<button type="button" data-edit="${esc(d.id)}"
+      aria-label="${n+1}本目 ${esc(d.snapshot.productName)} ${esc(stamp(d.startedAt))}を編集">
+      ${tin(d.productId)}<small>${esc(stamp(d.startedAt))}</small></button>`).join('');
+    if(strip.dataset.day!==day||markup!==previousStrip){
+      previousStrip=markup;
+      strip.innerHTML=markup;
+      if(lastCanIds&&strip.dataset.day===day&&drinks.length>lastCanIds.size){
+        for(const button of strip.children)if(!lastCanIds.has(button.dataset.edit))button.classList.add('placed');
+      }
+      strip.dataset.day=day;
+      lastCanIds=new Set(drinks.map(d=>d.id));
+    }
   }
   function timeline(drinks){
     return drinks.length?[...drinks].sort((a,b)=>b.startedAt.localeCompare(a.startedAt)).map(d=>`<div class="logRow"><button type="button" class="logEntry" data-edit="${esc(d.id)}"><span class="logTime">${esc(stamp(d.startedAt))}</span><span class="logInfo"><strong>${nameHTML(d.snapshot.productName)}</strong><small>${d.snapshot.volumeMl}mL · ${d.snapshot.alcoholPercent}% · 1本 · ${decimal(d.pureAlcoholGrams)}g</small><small>${d.purchasePriceYen===null?'価格未入力':money(d.purchasePriceYen)}${d.allocation==='included'?' · 旧本数の内訳':''}</small></span><span class="chevron" aria-hidden="true">›</span></button><button type="button" class="logDelete danger write" data-drink-delete="${esc(d.id)}" aria-label="${esc(stamp(d.startedAt))}の${esc(d.snapshot.productName)}を削除">削除</button></div>`).join(''):'<p class="empty">まだ記録はありません。<br>飲み始めに、ひとタップ。</p>';
@@ -235,23 +314,26 @@
     const chosen=availableProducts().find(p=>p.id===selectedId);
     $('selectedName').innerHTML=chosen?nameHTML(chosen.productName):'いつものお酒を<br>選びましょう';fitName();
     const none=!availableProducts().length;
-    $('chooseProduct').textContent=chosen?'銘柄変更':none?'バーコードで登録':'銘柄を選ぶ';
-    $('selectedFacts').textContent=chosen?chosen.volumeMl+'mL / '+chosen.alcoholPercent+'%':none?'まずは缶のバーコードを読んでください':'まずは銘柄を選んでください';
-    $('sessionBadge').textContent=active?'飲酒中':'飲酒前';
-    $('sessionCount').hidden=!active;$('sessionCountNumber').textContent=active?B.sessionSummary(state,active.id).count:'0';
-    $('startBtn').hidden=!!active;$('addBtn').hidden=!active;$('finishBtn').hidden=!active;
+    $('chooseProduct').setAttribute('aria-label',none?'バーコードで登録':'銘柄を選ぶ');
+    $('selectedFacts').textContent=chosen ? chosen.volumeMl+' mL  ／  '+chosen.alcoholPercent+'%'+
+      (chosen.referencePriceYen===null?'':'  ／  '+money(chosen.referencePriceYen)) : '読み取りか手動で登録できます';
+    $('productAlcohol').textContent=chosen?'純アルコール　'+decimal(B.pure(chosen))+' g':'';
     const last=active?state.drinks.filter(d=>d.sessionId===active.id).at(-1):null;
+    $('sessionBadge').textContent=active?'記録中　'+B.sessionSummary(state,active.id).count+'本'+
+      (last?'　·　直近 '+stamp(last.startedAt):''):'今日の、ひと缶。';
+    $('startBtn').hidden=!!active;
+    $('startBtn').textContent=none?'バーコードで登録':a.count?'＋ 1本記録':'＋ 1本目を記録';
+    $('addBtn').hidden=!active;
+    $('finishBtn').hidden=!active;
     const confirming=!!active&&Date.now()<confirmAddUntil;
-    $('addBtn').textContent=confirming?'もう1本追加する':!chosen?'銘柄を選んで1本追加':last&&selectedId!==last.productId?'この銘柄を1本追加':'＋1本';
+    $('addBtn').textContent=confirming?'もう1本追加する':!chosen?'銘柄を選ぶ':'＋ 1本追加';
     $('addBtn').classList.toggle('confirming',confirming);
-    $('actionHint').textContent=confirming?'1分以内に記録済みです。追加するならもう一度押してください':active?'新しい缶を飲み始めたら、押してください':'スタートで、選んだ銘柄の1本目を記録';
+    $('actionHint').hidden=!confirming;
+    $('actionHint').textContent='1分以内に記録済みです。追加するならもう一度押してください';
     for(const id of ['startBtn','addBtn'])$(id).disabled=blocked||Date.now()<busyUntil;
     $('todayDate').textContent=new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',month:'long',day:'numeric',weekday:'short'}).format(new Date());
-    $('dayBoundaryHint').textContent=(state.settings.dayStartHour?state.settings.dayStartHour+'時区切り · ':'')+day.slice(5).replace('-',' / ');
-    $('todayMetrics').innerHTML=`<div class="metric"><small>飲んだ本数</small><strong>${a.count}<span>本</span></strong><small>${a.unknownDetails?'うち銘柄未登録 '+a.unknownDetails+'本':'本日の合計'}</small></div><div class="metric"><small>純アルコール</small><strong>${a.alcohol.unknown===a.count&&a.count?'—':decimal(a.alcohol.value)}<span>g</span></strong><small>${a.alcohol.unknown?'未確認 '+a.alcohol.unknown+'本を除く':'容量 × 度数 × 0.8'}</small></div>`;
-    const recent=B.recentProducts(state);
-    $('recentProducts').hidden=recent.length<2;
-    $('recentProducts').innerHTML=recent.map(p=>`<button type="button" class="quickPick ${p.id===selectedId?'selected':''}" data-pick="${esc(p.id)}" aria-pressed="${p.id===selectedId}"><span>${esc(p.productName)}</span></button>`).join('');
+    renderCans(day,a);
+    renderShelf();
     const latest=active||[...state.sessions].filter(s=>state.drinks.some(d=>d.sessionId===s.id&&B.recordDay(d)===day)).sort((a,b)=>b.startedAt.localeCompare(a.startedAt))[0];
     $('sessionSummary').hidden=!latest;
     $('sessionSummary').innerHTML=latest?sessionHTML(latest):'';
@@ -523,6 +605,7 @@
     if(!state)return;
     guard(()=>{
       if(button.dataset.duplicate!==undefined)openDuplicate(Number(button.dataset.duplicate));
+      if(button.dataset.pin)togglePin(button.dataset.pin);
       if(button.dataset.pick)pick(button.dataset.pick);
       if(button.dataset.edit)openEdit(button.dataset.edit);
       if(button.dataset.productEdit)openProduct(state.products.find(p=>p.id===button.dataset.productEdit),true);
@@ -560,7 +643,7 @@
     commit(B.finish(state,last?last.startedAt:s.startedAt,s.id),'最後の1本の時刻で飲酒の終了を記録しました。','飲酒を終了しました');
   }
   $('finishAtLast').onclick=()=>guard(finishAtLast);
-  $('allProducts').onclick=()=>guard(()=>{ensureWrite();renderPicker();open('productPicker');});
+  $('allProducts').onclick=()=>guard(()=>{ensureWrite();$('canSearch').value='';renderPicker();open('productPicker');});
   for(const id of ['manualProduct','pickerManual','newProduct'])$(id).onclick=()=>guard(()=>openProduct());
   $('lookupJan').onclick=()=>guard(lookupJan,'productError');
   $('productForm').onsubmit=event=>{event.preventDefault();const record=event.submitter?.id==='saveAndRecord';guard(()=>{
@@ -672,7 +755,7 @@
     const barcode=window.KanBarcode.create({getState:()=>state,onReview:(p,message)=>guard(()=>openProduct(p,false,message))});
     for(const id of ['beerLiveButton','pickerBarcode'])$(id).onclick=()=>guard(()=>{ensureWrite();close('productPicker');barcode.start();});
     // With nothing registered yet, an empty picker is a dead end: go straight to the scanner.
-    $('chooseProduct').onclick=()=>guard(()=>{ensureWrite();if(!availableProducts().length){barcode.start();return;}renderPicker();open('productPicker');});
+    $('chooseProduct').onclick=()=>guard(()=>{ensureWrite();if(!availableProducts().length){barcode.start();return;}$('canSearch').value='';renderPicker();open('productPicker');});
   });
   if(!state){blocked=true;for(const el of document.querySelectorAll('.write'))el.disabled=true;switchView('settings');}
   window.addEventListener('storage',event=>{if(!event.key||[S?.KEY,S?.OLD_KEY].includes(event.key)){blocked=true;render();note('別の画面で記録が更新されました。再読み込みしてから操作してください。保存は停止しています。',true);}});

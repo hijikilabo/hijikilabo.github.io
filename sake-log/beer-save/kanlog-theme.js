@@ -5,18 +5,21 @@
     forest: { icon: './icon-forest.png', browserColor: '#004834' },
     linen: { icon: './icon-linen.png', browserColor: '#f4f0ec' }
   };
-  const controls = [...document.querySelectorAll('[data-app-theme]')];
+  const themeSwitch = document.getElementById('themeSwitch');
+  const controls = [...document.querySelectorAll('[data-app-theme]'), themeSwitch];
   const status = document.getElementById('themeStatus');
   const bridge = window.webkit?.messageHandlers?.kanlogAppearance;
 
   function applyTheme(name) {
     document.documentElement.dataset.theme = name;
+    themeSwitch.dataset.appTheme = name === 'forest' ? 'linen' : 'forest';
+    themeSwitch.setAttribute('aria-label', name === 'forest' ? '生成りに切り替える' : '深緑に切り替える');
     const palette = palettes[name];
     document.getElementById('themeBrandIcon').src = palette.icon;
     document.getElementById('themeFavicon').href = palette.icon;
     document.querySelector('meta[name="theme-color"]').content = palette.browserColor;
     for (const button of controls) {
-      button.setAttribute('aria-pressed', String(button.dataset.appTheme === name));
+      if (button !== themeSwitch) button.setAttribute('aria-pressed', String(button.dataset.appTheme === name));
     }
   }
 

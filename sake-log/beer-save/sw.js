@@ -1,4 +1,4 @@
-const CACHE='beer-save-kanlog-20261228-own';
+const CACHE='beer-save-kanlog-20261230-cans';
 const PREFIX='beer-save-';
 const ASSETS=['./','./index.html','./log.html','./kanlog.css','./kanlog-theme.js','./icon-forest.png','./icon-linen.png','./kanlog-app.js','./kanlog-maintenance.js','./beer-core.js','./beer-store.js','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./icon-maskable-512.png','./beer-recognition.js','./beer-live-barcode.js','./beer-camera-ui.js','./vendor/zxing-browser-0.2.1.min.js'];
 const ROOT=new URL('./',self.location.href);
