@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-29",
+    "category": "教育",
+    "importance": "中",
+    "headline": "【重要】認定証書・請求書等の発行に関するシステム障害のお知らせ - 日本診療放射線技師会",
+    "summary": "外部サービス「Portant」のシステム障害により、2026年12月25日（金）夜から認定証書や請求書等の発行ができない状況となっております。現在、復旧時期は未定です。会員の皆様には、ご不便、ご迷惑をおかけしますことを深くお詫び申し上げます。",
+    "why": "自分や施設が対象か確認し、申請の期限と必要な単位・書類を確認しておきましょう。",
+    "source": "日本診療放射線技師会",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RazNMc0lZOEVIZUJHMWlPZUg0SjdRNE9od1pzU2d4QTlvYjZMQUNaZmwxWkRpazQxeThOd09lRHdBdnNzQnc5VDFOVGJ5TjJDUjk4?oc=5",
+    "track": "official",
+    "summary_tried": "2026-12-30"
+  },
+  {
+    "date": "2026-12-29",
     "category": "制度",
     "importance": "中",
     "headline": "【厚生労働省医政局医事】（周知依頼）重要 第2報 医師の資格確認及び本人確認の徹底について",
@@ -2379,18 +2391,6 @@
     "why": "対象者と回答期限を確認しておきましょう。",
     "source": "日本放射線技術学会",
     "url": "https://www.jsrt.or.jp/data/news/70926/",
-    "track": "general",
-    "summary_tried": "2026-12-09"
-  },
-  {
-    "date": "2026-12-09",
-    "category": "教育",
-    "importance": "中",
-    "headline": "JRS-NEXT 論文執筆セミナー実習参加者募集",
-    "summary": "JRS-NEXT（JRS次世代委員会）は、第86回日本医学放射線学会総会で論文執筆セミナーを開催します。実習では、チューターと一緒に類似症例の報告を調べ、投稿先を選びます。生成AIも活用しながら症例経過と考察を書き進め、投稿までに確認・修正する点を整理します。",
-    "why": "",
-    "source": "日本医学放射線学会",
-    "url": "https://www.radiology.jp/next/info/20261209.html",
     "track": "general",
     "summary_tried": "2026-12-09"
   }
