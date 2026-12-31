@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-31T02:11+09:00",
-  "added": 8,
+  "checked_at": "2026-12-31T08:56+09:00",
+  "added": 5,
   "total": 200,
   "sources": {
     "医療機能評価機構": {
@@ -59,7 +59,7 @@
     "愛媛県診療放射線技師会": {
       "listed": 0,
       "picked": 0,
-      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1798650480\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1798650480\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
+      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1798674875\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1798674875\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
       "last_ok": "2026-11-28",
       "failing_since": "2026-11-28",
       "failing_days": 34,
@@ -76,18 +76,15 @@
       "last_ok": "2026-12-31"
     },
     "DCIS研究会": {
-      "listed": 0,
-      "picked": 0,
-      "sample": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <html> <head> <meta name=\"robots\" content=\"noindex\"> <meta http-equiv=\"content-language\" content=\"ja\" /> <meta http-equiv=\"content-type\" content=\"text/html; charset=shift_jis\" /> <meta http-equiv=\"content-style-type\" content=\"text/css\" /> <meta http-equiv=\"content-script-type\" content=\"text/javascript\" /> <!-- コンテンツIDに応じて、タイトルを変更 if 文--> <title>m3.com学会研究会 停止を伴う臨時メンテナンスのお知らせ</title> </head> <body> <h1>m3.com学会研究会 停止を伴う臨時メンテナンスのお知らせ</h1> <hr> <div> 平素よりm3.com学会研究会をご利用いただき、誠にありがとうございます。<br> ただいま、システムメンテナンスを実施させて頂いております。<br> <br> ------------------------------",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "last_ok": "2026-12-30",
       "failing_since": "2026-12-31",
       "failing_days": 1
     },
     "日本放射線腫瘍学会": {
-      "error": "URLError: <urlopen error timed out>",
-      "last_ok": "2026-12-30",
-      "failing_since": "2026-12-31",
-      "failing_days": 1
+      "listed": 33,
+      "picked": 0,
+      "last_ok": "2026-12-31"
     },
     "日本医学物理学会": {
       "listed": 10,
@@ -100,10 +97,9 @@
       "last_ok": "2026-12-31"
     },
     "日本IVR学会": {
-      "error": "URLError: <urlopen error timed out>",
-      "last_ok": "2026-12-30",
-      "failing_since": "2026-12-31",
-      "failing_days": 1
+      "listed": 10,
+      "picked": 0,
+      "last_ok": "2026-12-31"
     },
     "日本超音波医学会": {
       "listed": 10,
@@ -180,12 +176,10 @@
       "last_ok": "2026-12-31"
     },
     "日本放射線技術学会雑誌": {
-      "feed_entries": 13,
-      "rss_items": 13,
-      "contents_items": 1,
-      "listed": 13,
-      "added": 0,
-      "last_ok": "2026-12-31"
+      "error": "RSS: HTTP Error 502: Bad Gateway; 目次: HTTP Error 502: Bad Gateway",
+      "last_ok": "2026-12-31",
+      "failing_since": "2026-12-31",
+      "failing_days": 1
     },
     "日本消化器がん検診学会雑誌": {
       "feed_entries": 0,
@@ -206,16 +200,15 @@
     "日本磁気共鳴医学会雑誌": {
       "feed_entries": 1,
       "rss_items": 1,
-      "contents_items": 13,
-      "listed": 14,
+      "listed": 1,
+      "warning": "目次: HTTP Error 502: Bad Gateway",
       "added": 0,
       "last_ok": "2026-12-31"
     },
     "医学物理": {
-      "feed_entries": 0,
-      "rss_items": 0,
       "contents_items": 11,
       "listed": 11,
+      "warning": "RSS: HTTP Error 502: Bad Gateway",
       "added": 0,
       "last_ok": "2026-12-31"
     },
@@ -260,8 +253,8 @@
       "last_ok": "2026-12-31"
     },
     "要約": {
-      "tried": 5,
-      "filled": 5,
+      "tried": 2,
+      "filled": 1,
       "remaining": 0
     },
     "香川県技師会の予定表": {
@@ -309,8 +302,8 @@
       "items": 0
     },
     "不調の通知": {
-      "result": "not-configured",
-      "items": 2
+      "result": "no-items",
+      "items": 0
     }
   }
 }

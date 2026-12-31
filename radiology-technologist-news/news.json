@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-11-11",
+    "category": "教育",
+    "importance": "中",
+    "headline": "第28回 画像処理・表計算研修セミナー",
+    "summary": "",
+    "why": "",
+    "source": "日本放射線技術学会 中国・四国支部",
+    "url": "https://jsrt-chushi.jp/?p=6318",
+    "track": "general",
+    "summary_tried": "2026-12-31"
+  },
+  {
+    "date": "2026-12-30",
+    "category": "MRI",
+    "importance": "中",
+    "headline": "肺癌のリンパ節転移の診断にMRIは推奨されるか？ - 日本医学放射線学会",
+    "summary": "CTはT因子病期診断のみならず，N因子病期診断においてもリンパ節の解剖学的な局在診断（リンパ節マップ）には必須の検査である。しかし，転移の有無（N0 or N1/2/3）の診断能は18F-FDG-PET/CTがCTより […]…",
+    "why": "",
+    "source": "日本医学放射線学会",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UWmZ1bmJwcC13MXRQSEZqdF9UdUxyNDJwaTNzdGJtNFlMVGlxdFZqczIyTXU4N2pDQTBPS2JqakVIeFlhN2RKSndqcUgzNkh6SXVfWQ?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-31"
+  },
+  {
+    "date": "2026-11-10",
+    "category": "マンモグラフィ",
+    "importance": "中",
+    "headline": "乳房構成判定アトラスを公開しました。",
+    "summary": "",
+    "why": "",
+    "source": "日本乳癌検診学会",
+    "url": "https://www.jabcs.jp/pdf/breast_composition_judgment_atlas2026.pdf#d20261110",
+    "track": "general",
+    "summary_tried": "2026-12-31"
+  },
+  {
     "date": "2026-12-29",
     "category": "学術",
     "importance": "中",
@@ -2355,42 +2391,6 @@
     "why": "",
     "source": "Chosunbiz",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVUo5TVlkMkRidlQ1NHktVmctYXEwbUdSUFRiM05GUnJqWEpiaGpOa01uNS1mWmpuc2RhQUJoS2laOGpKX3ZzcHJ4bE1lUktGbE1DUGN6UEtSSVkwLTBjYzJTenZRVFRMeUZGd3FqVHk4Vl9PUVI1SFN0dWt5WGlRdNIBlAFBVV95cUxNc2tyc3hLNjBtVEFjTWRmYUtHV2ZIVnR3eU9IaDFpTU1pRXBKU2lNdS1rNzR6eTNNNEpfYzhZdE9TOXF6NURGaVdHOUVqZzBkdmw5ZGxGbVp6VW9HSk1xNks2MlV0UFNqaG1udEg1cmhLMTFYckgxNDc3Zk1BbU8tTDdOanc2dFJTTlQ2NUxUclFRNDU0?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-10"
-  },
-  {
-    "date": "2026-12-09",
-    "category": "その他",
-    "importance": "低",
-    "headline": "吉田し@借金450万→人生再建中の元放射線技師 (@1sqUKWcd7yfyRl2) on X - Howl.Link",
-    "summary": "週末は友人の結婚式。 やばすぎて草 今週は稼ぎどきのはずなのに。、…",
-    "why": "",
-    "source": "Howl.Link",
-    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9yUk12RHE2Q1YwUEF5T0lwSmEzMnRLMWJydUxqN3RBMDdtQk9XQ3lKU1I4cmpSSWhmMEVZ?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-10"
-  },
-  {
-    "date": "2026-11-11",
-    "category": "教育",
-    "importance": "中",
-    "headline": "2026年度　中国・四国支部リサーチセミナー（後期）",
-    "summary": "",
-    "why": "",
-    "source": "日本放射線技術学会 中国・四国支部",
-    "url": "https://jsrt-chushi.jp/?p=6322",
-    "track": "general",
-    "summary_tried": "2026-12-10"
-  },
-  {
-    "date": "2026-11-11",
-    "category": "教育",
-    "importance": "中",
-    "headline": "第28回 画像処理・表計算研修セミナー",
-    "summary": "",
-    "why": "",
-    "source": "日本放射線技術学会 中国・四国支部",
-    "url": "https://jsrt-chushi.jp/?p=6318",
     "track": "general",
     "summary_tried": "2026-12-10"
   }
