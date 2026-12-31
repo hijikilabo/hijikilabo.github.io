@@ -1,5 +1,29 @@
 [
   {
+    "date": "2027-01-01",
+    "category": "放射線治療",
+    "importance": "中",
+    "headline": "2026/12/31 会告/告示 第43回日本診療放射線技師学術大会および第14回アジア放射線治療シンポジウムの開催について",
+    "summary": "",
+    "why": "",
+    "source": "日本診療放射線技師会",
+    "url": "https://www.jart.jp/news/info/20270101-02",
+    "track": "official",
+    "summary_tried": "2027-01-01"
+  },
+  {
+    "date": "2026-12-31",
+    "category": "放射線治療",
+    "importance": "低",
+    "headline": "アルファタウ、膵臓がん放射線治療機器「Alpha DaRT」をイスラエルで承認 - 더파마뉴스",
+    "summary": "",
+    "why": "",
+    "source": "더파마뉴스",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX0lCZC1WSHRLT0M5TS1WWW1IRzBmTnVTZ2t5T2R1bmNDbUlPX1ZXX3VwM2V5OWN0bXRPNlI3b1N5WllWcU5kZV85bGhVV0hTSk9Zb3RkZmNXOXV1TEM2SXhhc1cwMnN3YjVYXzY3NGo2TkNYM0I3ZW9KSUtrSjBkakRNc2hnbVlVeXJuQkt6SkU1RklYTnJpMUlUem8?oc=5",
+    "track": "general",
+    "summary_tried": "2027-01-01"
+  },
+  {
     "date": "2026-11-11",
     "category": "教育",
     "importance": "中",
@@ -2367,30 +2391,6 @@
     "why": "",
     "source": "Infoseek",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OempmU0Y3VnVObFZ1WWNaTkZtZkpmZHMzQWZMd1ZISEYtSXZpZW83dmlTbXRsRUtGaW9NRTNnUEI4bWE4UTVIbm44eEVydDFjVTdqZkdzbGpSblRiX2pfQTlZazBDUDBYdW5QaUszVDJsdw?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-10"
-  },
-  {
-    "date": "2026-12-10",
-    "category": "学術",
-    "importance": "中",
-    "headline": "［お知らせ］第83回総会学術大会（JRC2027）参加登録と参加区分について",
-    "summary": "2027年 3月4日（木）正午 時点で、既に 日本放射線技術学会の 「正会員」として在籍されている方 は、第83回日本放射線技術学会総会学術大会（JRC2027）に 「正会員」の参加登録費区分で参加登録できます。",
-    "why": "",
-    "source": "日本放射線技術学会",
-    "url": "https://www.jsrt.or.jp/data/news/70942/",
-    "track": "general",
-    "summary_tried": "2026-12-10"
-  },
-  {
-    "date": "2026-12-10",
-    "category": "教育",
-    "importance": "中",
-    "headline": "【日本小児放射線学会】第24回 日本小児放射線学会教育セミナーについて",
-    "summary": "日本小児放射線学会より表題の周知依頼がございました。 詳細は下記URLをご確認ください。",
-    "why": "",
-    "source": "日本医学放射線学会",
-    "url": "https://www.radiology.jp/member_info/relation/20261210_01.html",
     "track": "general",
     "summary_tried": "2026-12-10"
   }

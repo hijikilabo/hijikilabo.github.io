@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-31T14:17+09:00",
+ "checked_at": "2027-01-01T02:15+09:00",
  "items": [
   {
    "title": "告示研修（基礎研修）",
@@ -312,6 +312,32 @@
    "apply_start": "",
    "apply_end": "",
    "place": "",
+   "category": "MRI",
+   "source": "日本磁気共鳴専門技術者認定機構"
+  },
+  {
+   "title": "第17回MR医療安全セミナー開催のお知らせ",
+   "url": "https://plaza.umin.ac.jp/~JMRTS/seminar/seminar2.html",
+   "kind": "JMRTS",
+   "status": "",
+   "event_start": "2027-11-29",
+   "event_end": "2027-11-29",
+   "apply_start": "",
+   "apply_end": "",
+   "place": "",
+   "category": "MRI",
+   "source": "日本磁気共鳴専門技術者認定機構"
+  },
+  {
+   "title": "第30回MR実践・先端講座開催のお知らせ",
+   "url": "https://www.jsmrm.jp/modules/meeting/index.php?content_id=5",
+   "kind": "JMRTS",
+   "status": "",
+   "event_start": "2027-12-19",
+   "event_end": "2027-12-19",
+   "apply_start": "",
+   "apply_end": "",
+   "place": "オンライン",
    "category": "MRI",
    "source": "日本磁気共鳴専門技術者認定機構"
   }
