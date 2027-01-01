@@ -1,6 +1,18 @@
 [
   {
     "date": "2027-01-01",
+    "category": "MRI",
+    "importance": "中",
+    "headline": "2027 謹賀新年 〜 Editorからのメッセージ",
+    "summary": "MRIfan.net読者の皆さま，明けましておめでとうございます！いつもMRIfan.netの記事をご覧いただきありがとうございます！2026年もご視聴いただきありがとうございました．本サイトは，全国の皆様の善意で...",
+    "why": "",
+    "source": "MRIfan.net",
+    "url": "https://mrifan.net/blog/23417",
+    "track": "official",
+    "summary_tried": "2027-01-01"
+  },
+  {
+    "date": "2027-01-01",
     "category": "放射線治療",
     "importance": "中",
     "headline": "2026/12/31 会告/告示 第43回日本診療放射線技師学術大会および第14回アジア放射線治療シンポジウムの開催について",
@@ -2381,17 +2393,5 @@
     "source": "PMDA",
     "url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13080",
     "track": "official"
-  },
-  {
-    "date": "2026-12-10",
-    "category": "核医学",
-    "importance": "低",
-    "headline": "大阪府内3施設のみ、前立腺がんの「68Ga -PSMA PET/CT」を阪和インテリジェント医療センターが開始｜Infoseekニュース - Infoseek",
-    "summary": "",
-    "why": "",
-    "source": "Infoseek",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OempmU0Y3VnVObFZ1WWNaTkZtZkpmZHMzQWZMd1ZISEYtSXZpZW83dmlTbXRsRUtGaW9NRTNnUEI4bWE4UTVIbm44eEVydDFjVTdqZkdzbGpSblRiX2pfQTlZazBDUDBYdW5QaUszVDJsdw?oc=5",
-    "track": "general",
-    "summary_tried": "2026-12-10"
   }
 ]
