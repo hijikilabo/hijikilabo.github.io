@@ -1,5 +1,17 @@
 [
   {
+    "date": "2027-01-02",
+    "category": "その他",
+    "importance": "低",
+    "headline": "「注射液に漂白剤」…放射線技師が裁判所に出頭＝韓国 - wowKorea",
+    "summary": "韓国で患者用の注射液に漂白剤と台所用洗剤を混ぜた容疑を持たれている30代の放射線技師が10日、拘束審査を受けるため裁判所に出頭し、「申し訳ありません」と述べた 。",
+    "why": "",
+    "source": "wowKorea",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WX3kxVGZMRGZMSDB2TENnWGJacDhqbi1HOVdTc0ZBU0lWTTBHSVZESWZMV2hkaWhBVGhQRjVuYjh1MFhRWUsxYTdRM0pydlFZZmVsWHA0Qm1Ldw?oc=5",
+    "track": "general",
+    "summary_tried": "2027-01-02"
+  },
+  {
     "date": "2027-01-01",
     "category": "MRI",
     "importance": "中",
@@ -2381,17 +2393,6 @@
     "why": "自施設に該当する機器・薬剤がないか確認しておきましょう。",
     "source": "PMDA",
     "url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13081",
-    "track": "official"
-  },
-  {
-    "date": "2026-12-10",
-    "category": "安全管理",
-    "importance": "高",
-    "headline": "医療機器の回収(クラスII)：セントリシティ・ユニバーサル・ビューワ(汎用画像診断装置ワークステーション)",
-    "summary": "GEヘルスケア・ジャパン株式会社",
-    "why": "自施設に該当する機器・薬剤がないか確認しておきましょう。",
-    "source": "PMDA",
-    "url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13080",
     "track": "official"
   }
 ]

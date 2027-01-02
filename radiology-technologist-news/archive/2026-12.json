@@ -96,6 +96,17 @@
   "summary_tried": "2026-12-10"
  },
  {
+  "date": "2026-12-10",
+  "category": "安全管理",
+  "importance": "高",
+  "headline": "医療機器の回収(クラスII)：セントリシティ・ユニバーサル・ビューワ(汎用画像診断装置ワークステーション)",
+  "summary": "GEヘルスケア・ジャパン株式会社",
+  "why": "自施設に該当する機器・薬剤がないか確認しておきましょう。",
+  "source": "PMDA",
+  "url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13080",
+  "track": "official"
+ },
+ {
   "date": "2026-12-09",
   "category": "検診",
   "importance": "中",
